@@ -1,0 +1,101 @@
+{
+  "timestamp": "2026-11-29T23:41:01.671680",
+  "failed": 0,
+  "cases": [
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_01_customer_checkout_payment",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_01b_checkout_voucher_total_and_vietqr",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_01c_static_qr_when_vietqr_unreachable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_02_restaurant_progress",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_03_shipper_delivers",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_04_chef_booking_quote_completion",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_05_recommendation_reasons_and_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_05b_several_dishes_one_restaurant_then_pay_once",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_05c_switch_restaurant_after_confirming",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_05d_customer_follows_the_shipper_live",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_06_admin_approves_partner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_07_other_user_transaction_denied",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_08_two_authenticated_shippers_race",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_09_two_authenticated_confirmations_race",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_10_mobile_checkout",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_11_mobile_sign_up_with_email_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_e2e_13b_register_without_email_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_ui_responsive_all_primary_pages",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.browser_cases.BrowserTests.test_ui_responsive_authenticated_pages",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    }
+  ]
+}

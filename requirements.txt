@@ -1,0 +1,17 @@
+Django>=5.2.18,<5.3
+mysqlclient>=2.2.7,<3
+python-dotenv>=1.1,<2
+Pillow>=11,<13
+django-axes>=8,<9
+anthropic>=1.17,<2
+openai>=3.49,<4
+httpx2>=2.16,<3
+whitenoise>=6.12,<7
+redis>=6,<9
+# Production WSGI server; Linux only (the Windows tunnel demo uses runserver, see scripts/demo_public.ps1)
+gunicorn>=23,<28; sys_platform != 'win32'
+dnspython>=2.6,<3
+# PDF export (invoice, booking receipt, revenue report)
+reportlab>=4.2,<5
+# QR code on the Android app page (/ung-dung/)
+qrcode>=8,<9

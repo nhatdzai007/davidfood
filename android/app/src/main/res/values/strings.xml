@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DavidFood</string>
+    <string name="error_title">Không kết nối được DavidFood</string>
+    <string name="error_message">Không mở được %1$s\n\n%2$s</string>
+    <string name="error_hint_local">Trên máy tính, chạy scripts\\start_android.ps1 để bật website và nối cổng 8000 cho máy ảo hoặc điện thoại cắm USB.</string>
+    <string name="error_hint_user">App chưa được nối với máy chủ DavidFood. Mở link demo DavidFood trên trình duyệt điện thoại, vào trang “Ứng dụng” và bấm “Mở trong app”. Hoặc bấm “Đổi địa chỉ máy chủ” rồi dán link demo.</string>
+    <string name="error_hint_remote">Kiểm tra Internet, hoặc đổi địa chỉ máy chủ nếu link demo đã thay đổi.</string>
+    <string name="retry">Thử lại</string>
+    <string name="change_server">Đổi địa chỉ máy chủ</string>
+    <string name="settings_title">Máy chủ DavidFood</string>
+    <string name="settings_label">Địa chỉ website</string>
+    <string name="settings_help">• Máy ảo Android Studio hoặc điện thoại cắm USB: http://localhost:8000/ (chạy scripts\\start_android.ps1 trên máy tính).\n• Máy ảo khi chưa nối cổng: http://10.0.2.2:8000/ (bản đồ quanh đây không lấy được GPS).\n• Điện thoại ở mạng khác: link https của demo công khai (scripts\\demo_public.cmd) hoặc tên miền VPS.\n\nĐịa chỉ http chỉ dùng được cho localhost, 127.0.0.1 và 10.0.2.2; máy chủ khác cần https.</string>
+    <string name="settings_save">Lưu và mở</string>
+    <string name="settings_reset">Dùng mặc định</string>
+    <string name="settings_clear">Đăng xuất và xóa dữ liệu duyệt</string>
+    <string name="settings_cleared">Đã xóa cookie và bộ nhớ đệm.</string>
+    <string name="settings_invalid">Nhập địa chỉ bắt đầu bằng http:// hoặc https://</string>
+    <string name="settings_insecure">Máy chủ ngoài máy này phải dùng https://</string>
+    <string name="settings_version">Phiên bản %1$s · mặc định %2$s</string>
+    <string name="download_started">Đang tải %1$s. Xem trong thông báo hoặc thư mục Download.</string>
+    <string name="download_saved">Đã lưu vào thư mục Download. Cài ứng dụng đọc PDF để mở tệp.</string>
+    <string name="download_failed">Không tải được tệp.</string>
+    <string name="no_app">Không có ứng dụng nào mở được liên kết này.</string>
+    <string name="connect_title">Kết nối máy chủ DavidFood?</string>
+    <string name="connect_message">Ứng dụng sẽ mở website tại:\n\n%1$s\n\nChỉ đồng ý nếu bạn vừa bấm \"Mở trong app\" trên trang DavidFood mà bạn tin tưởng.</string>
+    <string name="connect_ok">Kết nối</string>
+    <string name="connect_cancel">Hủy</string>
+    <string name="connect_invalid">Liên kết kết nối không hợp lệ (máy chủ phải dùng https).</string>
+    <string name="shortcut_dishes">Món ăn</string>
+    <string name="shortcut_chefs">Thuê đầu bếp</string>
+    <string name="shortcut_orders">Đơn hàng</string>
+    <string name="shortcut_server">Máy chủ</string>
+</resources>

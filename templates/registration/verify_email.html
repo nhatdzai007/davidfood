@@ -1,0 +1,11 @@
+<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;color:#24312c">
+<h2 style="color:#ff6b35">DavidFood</h2>
+<p>Xin chào <strong>{{ user.full_name }}</strong>,</p>
+<p>Cảm ơn bạn đã đăng ký DavidFood. Mã xác thực email của bạn là:</p>
+<p style="text-align:center;margin:22px 0"><span style="display:inline-block;font-size:30px;letter-spacing:10px;font-weight:bold;background:#fff4ee;border:1px solid #ffd5c2;border-radius:12px;padding:12px 20px 12px 30px">{{ code }}</span></p>
+<p style="font-size:13px;color:#7c817d;text-align:center">Mã có hiệu lực {{ minutes }} phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên DavidFood.</p>
+<p>Hoặc bấm nút dưới đây để xác thực ngay:</p>
+<p style="text-align:center;margin:28px 0"><a href="{{ link }}" style="background:#ff6b35;color:#fff;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:bold">Xác thực email</a></p>
+<p style="font-size:13px;color:#7c817d">Liên kết có hiệu lực trong {{ days }} ngày. Nếu nút không hoạt động, hãy mở: <br>{{ link }}</p>
+<p style="font-size:13px;color:#7c817d">Nếu bạn không đăng ký tài khoản, hãy bỏ qua email này.</p>
+</div>

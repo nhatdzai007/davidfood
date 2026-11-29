@@ -1,0 +1,5 @@
+{% extends 'dashboard/admin_base.html' %}
+{% block admin_content %}
+<a class="admin-detail-back" href="{% url 'manage_list' admin_detail_kind %}"><i data-lucide="arrow-left"></i>Về danh sách {{ title|lower }}</a>
+<div class="admin-detail-content">{% block content %}{% endblock %}</div>
+{% endblock %}

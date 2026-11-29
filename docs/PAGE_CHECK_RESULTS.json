@@ -1,0 +1,764 @@
+[
+  {
+    "path": "/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/mon-an/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/nha-hang/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/dau-bep/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/khuyen-mai/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/goi-y-mon-an/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/gioi-thieu/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dang-nhap/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dang-ky/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/quen-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/mon-an/com-ga-ap-chao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/nha-hang/com-nha-viet/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/dau-bep/nguyen-minh-tuan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dia-chi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/so-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/doi-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/thong-bao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/gio-hang/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/don-hang-cua-toi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/lich-dat-dau-bep/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/yeu-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/lich-su-thanh-toan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/khieu-nai/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/dat-dau-bep/nguyen-minh-tuan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/don-hang/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/lich-dat/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dia-chi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/so-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/doi-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/thong-bao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-nha-hang/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-nha-hang/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-nha-hang/mon-an/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/don-hang-cua-toi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/bao-cao/xuat/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-nha-hang/mon-an/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-doi-tac/hours/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-doi-tac/options/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dia-chi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/so-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/doi-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/thong-bao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-dau-bep/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-dau-bep/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-dau-bep/lich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/lich-dat-dau-bep/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/bao-cao/xuat/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-doi-tac/availability/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dia-chi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/so-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/doi-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/thong-bao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/giao-hang/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/don-hang-cua-toi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-ly-doi-tac/delivery/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/ho-so/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/dia-chi/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/so-thich/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/tai-khoan/doi-mat-khau/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/thong-bao/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/bao-cao/xuat/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/user/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/user/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/partnerapplication/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/restaurant/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/restaurant/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/restaurant/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/category/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/category/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/category/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dish/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dish/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dish/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dishoption/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dishoption/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dishoption/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/openinghour/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/openinghour/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/openinghour/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/chef/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/chef/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/chef/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/servicepackage/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/servicepackage/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/servicepackage/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/availability/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/availability/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/availability/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dayoff/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dayoff/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/dayoff/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/booking/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/quote/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/order/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/payment/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/paymentevent/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/deliveryprofile/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/deliveryprofile/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/deliveryprofile/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/deliveryassignment/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/voucher/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/voucher/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/voucher/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/banner/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/banner/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/banner/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/review/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/review/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/complaint/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/complaint/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/notification/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/auditlog/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/systemsetting/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/systemsetting/1/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  },
+  {
+    "path": "/quan-tri/quan-ly/systemsetting/them/",
+    "expected": 200,
+    "actual": 200,
+    "pass": true
+  }
+]

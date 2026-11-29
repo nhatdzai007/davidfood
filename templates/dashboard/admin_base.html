@@ -1,0 +1,23 @@
+{% load static foodie %}<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#142132">
+<title>{% block title %}{{ title|default:'Tổng quan' }} · DavidFood Admin{% endblock %}</title><link rel="manifest" href="{% url 'manifest' %}"><link rel="apple-touch-icon" href="{% static 'icons/apple-touch-icon.png' %}">
+<link rel="icon" href="{% static 'images/favicon.svg' %}" type="image/svg+xml">
+<link rel="stylesheet" href="{% static 'vendor/bootstrap.min.css' %}"><link rel="stylesheet" href="{% static 'css/style.css' %}"><link rel="stylesheet" href="{% static 'css/admin.css' %}?v=20261009">
+{% block head %}{% endblock %}</head>
+<body class="admin-body" data-authenticated="yes">
+<a class="admin-skip-link" href="#adminMain">Đến nội dung chính</a>
+<button class="admin-backdrop" type="button" data-admin-close aria-label="Đóng menu" tabindex="-1" hidden></button>
+<aside class="admin-sidebar" id="adminSidebar" aria-label="Điều hướng quản trị">
+  <div class="admin-brand-row"><a class="brand admin-brand" href="{% url 'admin_dashboard' %}"><span class="brand-icon"><i data-lucide="chef-hat"></i></span><span>David<span class="brand-accent">Food</span><small>ADMIN WORKSPACE</small></span></a><button class="admin-icon-button admin-sidebar-close" type="button" data-admin-close aria-label="Đóng menu"><i data-lucide="x"></i></button></div>
+  <div class="admin-workspace-label"><span class="admin-workspace-symbol"><i data-lucide="shield-check"></i></span><div><strong>Không gian quản trị</strong><small>Vận hành những bữa ngon</small></div><span class="admin-online-dot"></span></div>
+  <nav class="admin-navigation">{% admin_navigation %}</nav>
+  <div class="admin-sidebar-bottom"><a href="{% url 'home' %}"><i data-lucide="external-link"></i>Về trang khách hàng<i data-lucide="arrow-up-right"></i></a><div class="admin-sidebar-account"><span class="admin-avatar">{{ user.full_name|slice:':1'|upper }}</span><div><strong>{{ user.full_name|default:'Quản trị viên' }}</strong><small>Quản trị viên</small></div><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button type="submit" aria-label="Đăng xuất" title="Đăng xuất"><i data-lucide="log-out"></i></button></form></div></div>
+</aside>
+<div class="admin-workspace">
+  <header class="admin-topbar"><div class="admin-topbar-left"><button class="admin-icon-button admin-menu-toggle" type="button" data-admin-toggle aria-controls="adminSidebar" aria-expanded="false" aria-label="Mở menu quản trị"><i data-lucide="menu"></i></button><nav class="admin-breadcrumb" aria-label="Đường dẫn"><a href="{% url 'admin_dashboard' %}"><i data-lucide="layout-dashboard"></i><span>Quản trị</span></a><i data-lucide="chevron-right"></i><span>{{ model_title|default:title|default:'Tổng quan nền tảng' }}</span></nav></div><div class="admin-topbar-right"><span class="admin-today"><i data-lucide="calendar-days"></i>{% now 'd/m/Y' %}</span><a class="admin-icon-button admin-notifications" href="{% url 'notifications' %}" aria-label="Thông báo"><i data-lucide="bell"></i><span class="count-badge" data-notification-count {% if not unread_count %}hidden{% endif %}>{{ unread_count }}</span></a><span class="admin-topbar-divider"></span><a class="admin-topbar-account" href="{% url 'account' %}"><span class="admin-avatar">{{ user.full_name|slice:':1'|upper }}</span><span><strong>Quản trị viên</strong><small>DavidFood</small></span><i data-lucide="chevron-down"></i></a></div></header>
+  <main class="admin-main" id="adminMain">{% if messages %}<div class="admin-messages" aria-live="polite">{% for message in messages %}<div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} alert-dismissible fade show"><i data-lucide="{% if message.tags == 'error' %}circle-alert{% else %}circle-check{% endif %}"></i>{{ message }}<button class="btn-close" data-bs-dismiss="alert" aria-label="Đóng"></button></div>{% endfor %}</div>{% endif %}{% block admin_content %}{% endblock %}</main>
+  <footer class="admin-footer"><span>© {% now 'Y' %} DavidFood <span>·</span> Chăm chút từng bữa ngon</span><span><i data-lucide="shield-check"></i>Không gian quản trị</span></footer>
+</div>
+<script src="{% static 'vendor/bootstrap.bundle.min.js' %}"></script><script src="{% static 'vendor/lucide.min.js' %}"></script><script src="{% static 'vendor/sweetalert2.all.min.js' %}"></script><script src="{% static 'js/app.js' %}"></script><script src="{% static 'js/admin.js' %}?v=20261009"></script>{% block scripts %}{% endblock %}
+<script src="{% static 'js/pwa.js' %}" defer></script></body></html>

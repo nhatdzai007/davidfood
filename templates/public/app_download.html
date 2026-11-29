@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% block title %}Ứng dụng Android · DavidFood{% endblock %}{% block content %}
+<div class="container-wide page-shell">
+  <div class="page-heading"><span class="eyebrow orange">DAVIDFOOD TRÊN ĐIỆN THOẠI</span><h1 class="mt-2">Ứng dụng DavidFood cho Android</h1>
+    <p>Cùng tài khoản, giỏ hàng và đơn hàng với website: đặt món trên app, nhà hàng nhận đơn trên web, trạng thái cập nhật ở cả hai nơi.</p></div>
+  {% if in_app %}<div class="notice mb-3"><strong>Bạn đang dùng ứng dụng DavidFood.</strong> App đang kết nối tới {{ server }}</div>{% endif %}
+  {% if is_local %}<div class="notice mb-3">Trang đang mở bằng địa chỉ nội bộ <strong>{{ server }}</strong>, nên điện thoại ở mạng khác không mở được. Trên máy tính, chạy <strong>scripts\demo_public.cmd</strong> để có link https công khai, rồi mở <strong>/ung-dung/</strong> trên link đó.</div>{% endif %}
+  <div class="app-download">
+    <section class="panel app-steps">
+      <h2>1. Cài ứng dụng</h2>
+      {% if apk %}
+        <p>Bản Android 8.0 trở lên · {{ apk.size_mb }} MB · build {{ apk.built|date:'d/m/Y H:i' }}</p>
+        <a class="btn btn-primary" href="{% url 'app_apk' %}" download><i data-lucide="download"></i>Tải DavidFood.apk</a>
+        <p class="muted mt-2">Khi Android hỏi, cho phép trình duyệt <em>cài ứng dụng không rõ nguồn</em> rồi bấm Cài đặt. App ký bằng khóa riêng của đồ án, không qua Google Play.</p>
+      {% else %}
+        <p class="muted">Máy chủ chưa có bản cài. Trên máy tính chạy <strong>android\build.ps1 -Release</strong>, sau đó tải lại trang này.</p>
+      {% endif %}
+      <h2 class="mt-4">2. Kết nối app với máy chủ này</h2>
+      <p>Mở trang này bằng Chrome trên điện thoại đã cài app, bấm nút dưới đây rồi chọn <strong>Kết nối</strong>.</p>
+      <a class="btn btn-primary" href="{{ intent_url }}"><i data-lucide="smartphone"></i>Mở trong app DavidFood</a>
+      <p class="muted mt-2">Hoặc trong app chọn <em>Đổi địa chỉ máy chủ</em> (nhấn giữ icon app → Máy chủ) và dán địa chỉ:</p>
+      <p><code>{{ server }}</code> <button type="button" class="btn btn-white btn-sm" data-copy="{{ server }}">Sao chép</button></p>
+      <h2 class="mt-4">iPhone hoặc máy tính</h2>
+      <p>Dùng ngay website: trên iPhone mở bằng Safari → Chia sẻ → <em>Thêm vào MH chính</em>; trên Chrome/Edge bấm <em>Cài ứng dụng DavidFood</em>.</p>
+    </section>
+    <aside class="panel app-qr">
+      <h2>Quét để mở trên điện thoại</h2>
+      <div class="app-qr-code" role="img" aria-label="Mã QR dẫn tới {{ page_url }}">{{ qr|safe }}</div>
+      <p class="muted">{{ page_url }}</p>
+    </aside>
+  </div>
+</div>{% endblock %}

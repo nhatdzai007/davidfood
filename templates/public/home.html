@@ -1,0 +1,135 @@
+{% extends 'base.html' %}{% load static foodie %}{% block content %}
+<div class="container-wide home-main">
+    <div class="welcome-line"><span><i data-lucide="sun"></i> Không sợ đói, có DavidFood lo! </span><span>Khám phá vị
+            ngon
+            quanh bạn <i data-lucide="map-pin"></i></span></div>
+    <section class="hero">
+        <div class="hero-content"><span class="eyebrow hero-eyebrow"><span></span> MÓN NGON ĐẾN TẬN CỬA</span>
+            <h1>Hôm nay ăn gì?<br><span>DavidFood</span> lo hết!</h1>
+            <p>Đặt món ngon từ nhà hàng yêu thích hoặc thuê đầu bếp<br class="desktop-only"> chuyên nghiệp nấu ăn ngay
+                tại nhà.</p>
+            <div class="hero-buttons"><a href="{% url 'dishes' %}" class="btn btn-primary">Đặt món ngay <i
+                        data-lucide="arrow-right"></i></a><a href="{% url 'chefs' %}" class="btn btn-white"><i
+                        data-lucide="chef-hat"></i>Thuê đầu bếp</a></div>
+            <div class="hero-trust">
+                <div class="tiny-avatars"><img src="{% static 'images/chef.jpg' %}" alt="Đầu bếp"><img
+                        src="{% static 'images/chef2.jpg' %}" alt="Đối tác"><span><i data-lucide="heart"></i></span>
+                </div>
+                <div>
+                    <div class="review-stars">★★★★★</div><small>Niềm vui bắt đầu từ một bữa ăn ngon</small>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-orbit"></div><img class="hero-food" src="{% static 'images/hero.jpg' %}"
+                alt="Bữa ăn tươi ngon với rau củ và nguyên liệu đầy màu sắc">
+            <div class="hero-floating fresh"><span>🌿</span>
+                <div>Tươi ngon mỗi ngày<small>Chọn kỹ từ nguyên liệu</small></div>
+            </div>
+            <div class="hero-floating delivery"><span><i data-lucide="bike"></i></span>
+                <div>Bữa ngon đang đến!<small>Giao tận nhà, thật tiện</small></div>
+            </div><span class="hero-doodle one">✦</span><span class="hero-doodle two">✧</span>
+        </div>
+    </section>
+    <section class="category-section">
+        <div class="section-heading">
+            <div>
+                <h2>Bạn đang thèm gì?</h2>
+                <p>Muôn vị ngon, chọn đúng món bạn thích.</p>
+            </div><a class="text-link" href="{% url 'dishes' %}">Tất cả danh mục <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="category-row">{% for category in categories %}<a class="category-item"
+                href="{% url 'dishes' %}?category={{ category.slug }}"><span>{{ category.emoji }}</span><strong>{{ category.name }}</strong></a>{% endfor %}</div>
+    </section>
+    <section class="promo-grid"><a href="{% url 'promotions' %}" class="promo-card peach">
+            <div><span class="eyebrow">BỮA NGON, GIÁ XINH</span>
+                <h3>Ngon hơn khi<br>có ưu đãi!</h3>
+                <p>Khám phá mã giảm giá hôm nay</p><span class="promo-cta">Lấy mã ngay <i
+                        data-lucide="arrow-right"></i></span>
+            </div><img src="{% static 'images/burger.jpg' %}" alt="Burger thơm ngon">
+        </a><a href="{% url 'chefs' %}" class="promo-card green">
+            <div><span class="eyebrow">ĐẦU BẾP TẠI NHÀ</span>
+                <h3>Bữa cơm nhà,<br>chuẩn vị đầu bếp.</h3>
+                <p>Bạn thư giãn, chuyện bếp để chúng tôi</p><span class="promo-cta">Khám phá dịch vụ <i
+                        data-lucide="arrow-right"></i></span>
+            </div><img src="{% static 'images/chef.jpg' %}" alt="Đầu bếp chuyên nghiệp">
+        </a><a href="{% url 'recommendations' %}" class="promo-card lavender">
+            <div><span class="eyebrow"><i data-lucide="sparkles"></i> GỢI Ý THÔNG MINH</span>
+                <h3>Đúng khẩu vị.<br>Vừa túi tiền.</h3>
+                <p>Để DavidFood chọn món cùng bạn</p><span class="promo-cta">Thử gợi ý ngay <i
+                        data-lucide="arrow-right"></i></span>
+            </div><img src="{% static 'images/salad.jpg' %}" alt="Salad đầy màu sắc">
+        </a></section>
+    {% include 'components/dinner_suggestions.html' %}
+    <section class="food-section">
+        <div class="section-heading">
+            <div><span class="eyebrow orange">ĐƯỢC YÊU THÍCH MỖI NGÀY</span>
+                <h2>Món ngon không thể bỏ lỡ <span class="heading-emoji">🔥</span></h2>
+                <p>Những lựa chọn khiến bạn muốn đặt thêm lần nữa.</p>
+            </div><a class="text-link" href="{% url 'dishes' %}">Xem tất cả món <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="filter-chips"><a class="active" href="{% url 'dishes' %}"><i data-lucide="flame"></i> Phổ biến</a><a
+                href="{% url 'dishes' %}?sort=rating"><i data-lucide="star"></i> Đánh giá cao</a><a
+                href="{% url 'dishes' %}?promo=1"><i data-lucide="badge-percent"></i> Giá ưu đãi</a><a
+                href="{% url 'dishes' %}?vegetarian=1"><i data-lucide="leaf"></i> Ăn xanh, sống khỏe</a><a
+                href="{% url 'dishes' %}?max_price=50000"><i data-lucide="wallet"></i> Dưới 50.000đ</a></div>
+        <div class="food-grid">{% for dish in dishes %}{% include 'components/dish_card.html' %}{% empty %}{% include 'components/empty.html' %}{% endfor %}</div>
+    </section>
+    <section class="smart-banner">
+        <div class="smart-symbol"><i data-lucide="sparkles"></i></div>
+        <div><span class="eyebrow">HIỂU BẠN HƠN QUA TỪNG BỮA ĂN</span>
+            <h2>Chưa biết ăn gì? Để chúng mình gợi ý.</h2>
+            <p>Món ngon hợp sở thích, phù hợp ngân sách và ở ngay gần bạn.</p>
+        </div><a href="{% url 'recommendations' %}" class="btn btn-purple">Tìm món hợp với tôi <i
+                data-lucide="arrow-right"></i></a>
+    </section>
+    <section>
+        <div class="section-heading">
+            <div>
+                <h2>Nhà hàng quen, món ngon mới</h2>
+                <p>Những căn bếp được yêu thích quanh bạn.</p>
+            </div><a href="{% url 'restaurants' %}" class="text-link">Khám phá nhà hàng <i
+                    data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="restaurant-grid" data-uses-location>{% for restaurant in restaurants %}{% include 'components/restaurant_card.html' %}{% endfor %}</div>
+    </section>
+    <section class="chef-section">
+        <div class="section-heading">
+            <div><span class="eyebrow orange">MỘT TRẢI NGHIỆM KHÁC BIỆT</span>
+                <h2>Mang nhà hàng về căn bếp của bạn</h2>
+                <p>Đầu bếp tận tâm. Thực đơn riêng. Bữa ăn đáng nhớ.</p>
+            </div><a class="text-link" href="{% url 'chefs' %}">Gặp gỡ đầu bếp <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="chef-grid">{% for chef in chefs %}{% include 'components/chef_card.html' %}{% endfor %}</div>
+    </section>
+    <section class="how-it-works">
+        <div class="section-heading centered">
+            <div><span class="eyebrow orange">THẬT DỄ ĐỂ ĂN NGON</span>
+                <h2>Bữa ngon đến bạn trong 3 bước</h2>
+            </div>
+        </div>
+        <div class="steps-grid">
+            <div><span class="step-icon"><i data-lucide="search"></i><b>01</b></span>
+                <h3>Chọn món bạn thích</h3>
+                <p>Khám phá món ngon hoặc tìm<br>đầu bếp hợp với bữa ăn của bạn.</p>
+            </div>
+            <div><span class="step-icon"><i data-lucide="shopping-bag"></i><b>02</b></span>
+                <h3>Đặt thật dễ dàng</h3>
+                <p>Chọn địa chỉ, xác nhận đơn.<br>Mọi thông tin đều rõ ràng.</p>
+            </div>
+            <div><span class="step-icon"><i data-lucide="utensils"></i><b>03</b></span>
+                <h3>Thưởng thức & sẻ chia</h3>
+                <p>Đón bữa ngon ngay tại nhà.<br>Chia sẻ niềm vui bằng một đánh giá.</p>
+            </div>
+        </div>
+    </section>
+    <section class="reviews-section">
+        <div class="section-heading">
+            <div>
+                <h2>Những bữa ăn, những niềm vui</h2>
+                <p>Lắng nghe chia sẻ từ cộng đồng DavidFood.</p>
+            </div><span class="review-stars">★★★★★</span>
+        </div>
+        <div class="review-grid">{% include 'components/reviews.html' %}</div>
+    </section>
+</div>{% endblock %}

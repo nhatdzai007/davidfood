@@ -1,0 +1,59 @@
+{% extends 'base.html' %}{% block title %}Xác thực email · DavidFood{% endblock %}{% block content %}
+<div class="container-wide page-shell"><div class="form-panel verify-panel">
+  <span class="verify-icon" aria-hidden="true"><i data-lucide="mail-check"></i></span>
+  <span class="eyebrow orange">BƯỚC CUỐI CÙNG</span>
+  <h1 class="mt-3">Xác thực email của bạn</h1>
+  <p>Chúng mình đã gửi <b>mã 6 số</b> và một liên kết xác thực tới <b class="verify-email">{{ pending.email }}</b>.
+     Nhập mã dưới đây (có hiệu lực {{ minutes }} phút) hoặc bấm nút trong email. Không thấy thư? Hãy xem cả mục <b>Spam / Quảng cáo</b>.</p>
+  {% if bounced %}<div class="verify-bounce" data-bounced role="alert"><i data-lucide="mail-x"></i><div><b>Email không tồn tại</b><span>{{ bounce_message }} Thư xác thực gửi tới địa chỉ này đã bị trả lại, nên bạn sẽ không nhận được mã. Hãy đổi sang email khác ở ô bên dưới.</span></div></div>{% endif %}
+  {% if watch_bounces %}<div class="verify-bounce" data-bounce-live hidden role="alert"><i data-lucide="mail-x"></i><div><b>Email không tồn tại</b><span>Thư gửi tới {{ pending.email }} vừa bị trả lại: máy chủ thư báo không có hộp thư này. Hãy đổi sang email khác.</span></div></div>{% endif %}
+  {% if console_mail %}<div class="notice mb-3"><i data-lucide="terminal"></i> Máy chủ chưa cấu hình SMTP (Gmail) nên email chỉ được in ra cửa sổ chạy server, chưa tới hộp thư thật. Xem mục “Gửi email thật” trong README.</div>{% endif %}
+
+  <form method="post" class="verify-code-form" novalidate>{% csrf_token %}<input type="hidden" name="action" value="code">
+    {% with form=code_form %}{% include 'shared/fields.html' %}{% endwith %}
+    <button class="btn btn-primary w-100">Xác thực <i data-lucide="arrow-right"></i></button>
+  </form>
+
+  <form method="post" class="verify-resend">{% csrf_token %}<input type="hidden" name="action" value="resend">
+    <span>Chưa nhận được mã?</span>
+    <button class="btn btn-outline btn-sm" data-resend data-wait="{{ wait }}" {% if wait %}disabled{% endif %}>Gửi lại mã{% if wait %} ({{ wait }}s){% endif %}</button>
+  </form>
+
+  <details class="verify-change" data-change-email{% if email_form.errors or bounced %} open{% endif %}>
+    <summary>Nhập nhầm email? Đổi sang email khác</summary>
+    <form method="post">{% csrf_token %}<input type="hidden" name="action" value="email">
+      {% with form=email_form %}{% include 'shared/fields.html' %}{% endwith %}
+      <button class="btn btn-outline w-100">Đổi email và gửi mã mới</button>
+    </form>
+  </details>
+  <p class="auth-links">Tài khoản chỉ đăng nhập được sau khi xác thực email.</p>
+</div></div>
+<script>
+{% if watch_bounces %}(() => {  // for 3 minutes after sending, ask whether the e-mail bounced as "does not exist"
+  const live = document.querySelector('[data-bounce-live]'), started = Date.now();
+  async function poll() {
+    try {
+      const data = await (await fetch('{% url "verify_status" %}', {headers: {Accept: 'application/json'}, credentials: 'same-origin'})).json();
+      if (data.bounced) {
+        live.hidden = false;
+        document.querySelector('[data-change-email]').open = true;
+        document.querySelector('[data-resend]')?.setAttribute('disabled', '');
+        live.scrollIntoView({block: 'center', behavior: 'smooth'});
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+      if (!data.pending || !data.checkable) return;
+    } catch { /* try again */ }
+    if (Date.now() - started < 180000) setTimeout(poll, 8000);
+  }
+  setTimeout(poll, 6000);
+})();{% endif %}
+(() => {  // live countdown on "Gửi lại mã"
+  const b = document.querySelector('[data-resend]');
+  let left = Number(b && b.dataset.wait) || 0;
+  if (!left) return;
+  const tick = () => { left -= 1; b.textContent = left > 0 ? `Gửi lại mã (${left}s)` : 'Gửi lại mã'; b.disabled = left > 0; if (left > 0) setTimeout(tick, 1000); };
+  setTimeout(tick, 1000);
+})();
+</script>
+{% endblock %}

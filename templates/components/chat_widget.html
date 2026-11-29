@@ -1,0 +1,35 @@
+{% load static %}{% url 'llm_health' as health_url %}<section class="chat {% if inline %}chat-inline{% else %}chat-floating{% endif %}" data-chat {% if not inline %}hidden id="chatPanel" role="dialog" aria-modal="false"{% endif %}
+  data-history="{% url 'chat_history' %}" data-send="{% url 'chat_send' %}" data-reset="{% url 'chat_reset' %}" data-health="{{ health_url }}" data-backend="{{ chat_backend|default:'' }}"
+  data-csrf="{{ csrf_token }}" data-leaflet-js="{% static 'vendor/leaflet.js' %}" data-leaflet-css="{% static 'vendor/leaflet.css' %}" data-enabled="{% if chat_enabled %}yes{% else %}no{% endif %}" aria-label="Trợ lý tư vấn DavidFood">
+  <header class="chat-head">
+    <span class="chat-avatar" aria-hidden="true"><i data-lucide="chef-hat"></i></span>
+    <div class="chat-title"><strong>Trợ lý DavidFood</strong>
+      <small class="chat-health" aria-live="polite"><span class="chat-dot" data-chat-dot data-state="{% if health_url %}checking{% elif chat_ai %}ok{% else %}rules{% endif %}"></span><span data-chat-health-text>{% if health_url %}Đang kiểm tra trợ lý AI…{% elif chat_ai %}Trợ lý AI sẵn sàng{% else %}Trả lời tự động theo dữ liệu DavidFood{% endif %}</span></small>
+    </div>
+    <button type="button" class="chat-icon-btn" data-chat-new title="Cuộc trò chuyện mới" aria-label="Cuộc trò chuyện mới"><i data-lucide="square-pen"></i></button>
+    {% if not inline %}<button type="button" class="chat-icon-btn" data-chat-close title="Đóng" aria-label="Đóng trợ lý"><i data-lucide="x"></i></button>{% endif %}
+  </header>
+  <div class="chat-body">
+    <div class="chat-log" data-chat-log role="log" aria-live="polite" aria-label="Nội dung trò chuyện"></div>
+    <button type="button" class="chat-jump" data-chat-jump hidden aria-label="Xuống tin nhắn mới nhất"><i data-lucide="arrow-down"></i></button>
+  </div>
+  <div class="chat-chips" data-chat-chips hidden role="group" aria-label="Câu hỏi gợi ý">
+    <span class="chat-chips-label">Bạn có thể hỏi nhanh</span>
+    <button type="button" data-prompt="Tối nay ăn gì cho nhẹ bụng?"><i data-lucide="moon"></i>Tối nay ăn gì?</button>
+    <button type="button" data-prompt="Gợi ý món chay dưới 50.000đ"><i data-lucide="leaf"></i>Chay dưới 50k</button>
+    <button type="button" data-prompt="Mình đặt cơm trưa cho 5 người, ngân sách 300.000đ"><i data-lucide="users-round"></i>Đặt cho 5 người</button>
+    <button type="button" data-prompt="Nhà mình 2 người lớn, 2 trẻ em, muốn thuê đầu bếp nấu cuối tuần"><i data-lucide="chef-hat"></i>Thuê đầu bếp</button>
+    <button type="button" data-prompt="Có mã giảm giá nào đang áp dụng không?"><i data-lucide="ticket-percent"></i>Khuyến mãi</button>
+    <button type="button" data-prompt="Quanh đây có quán ăn nào ngon?" data-needs-location><i data-lucide="map-pin"></i>Quán gần tôi</button>
+  </div>
+  <form class="chat-form" data-chat-form>
+    <label class="visually-hidden" for="chatInput{% if inline %}Inline{% endif %}">Nhập câu hỏi cho trợ lý</label>
+    <div class="chat-compose">
+      <button type="button" class="chat-loc" data-chat-loc aria-pressed="false" title="Chia sẻ vị trí để tìm quán gần bạn" aria-label="Chia sẻ vị trí"><i data-lucide="map-pin"></i></button>
+      <textarea id="chatInput{% if inline %}Inline{% endif %}" rows="1" maxlength="1000" placeholder="Bạn muốn ăn gì hôm nay?" enterkeyhint="send"></textarea>
+      <button type="submit" class="chat-send" aria-label="Gửi" title="Gửi (Enter)" disabled><i data-lucide="send-horizontal"></i></button>
+    </div>
+  </form>
+  <p class="chat-foot">{% if chat_ai or chat_backend == 'local' %}AI có thể nhầm lẫn – kiểm tra lại giá và món trước khi đặt.{% else %}Trợ lý tự động trả lời theo dữ liệu thực của DavidFood.{% endif %}</p>
+</section>
+{% if not inline and chat_enabled %}<button type="button" class="chat-launcher" data-chat-open aria-label="Mở trợ lý tư vấn" aria-controls="chatPanel"><span class="chat-launcher-icon" aria-hidden="true"><i data-lucide="message-circle-heart"></i></span><span class="chat-launcher-text">Hỏi trợ lý</span></button>{% endif %}

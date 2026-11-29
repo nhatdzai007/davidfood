@@ -1,0 +1,25 @@
+{% extends 'base.html' %}{% block title %}Tin nhắn · DavidFood{% endblock %}
+{% block content %}<div class="container-wide page-shell">{% if user.role != 'customer' %}<div class="dashboard-layout">{% include 'dashboard/sidebar.html' %}<section class="dashboard-content">{% endif %}
+<div class="page-heading">
+  <h1>Tin nhắn</h1>
+  <p>{% if user.role == 'customer' %}Trò chuyện với nhà hàng và đầu bếp. Trợ lý tự động trả lời ngay; bấm “Gặp người thật” khi cần nhân viên.{% else %}Khách nhắn cho bạn được trợ lý trả lời tự động ngay. Bấm vào cuộc trò chuyện để xem và “Tiếp quản” khi muốn tự trả lời.{% endif %}</p>
+</div>
+<div class="panel msg-inbox">
+  {% for t in threads %}
+  <a class="msg-row{% if t.unread %} unread{% endif %}" href="{% url 'message_thread' t.pk %}">
+    <span class="avatar">{% if user.role == 'customer' %}{{ t.partner_name|slice:':1'|upper }}{% else %}{{ t.customer.full_name|slice:':1'|upper }}{% endif %}</span>
+    <span class="msg-row-body">
+      <strong>{% if user.role == 'customer' %}{{ t.partner_name }}{% else %}{{ t.customer.full_name }}{% endif %}</strong>
+      <small>{% if t.last %}{% if t.last.kind == 'bot' %}Trợ lý: {% elif t.last.kind == 'partner' and user.role == 'customer' %}{{ t.partner_name }}: {% elif t.last.kind == 'customer' and user.role != 'customer' %}Khách: {% endif %}{{ t.last.body|truncatechars:90 }}{% endif %}</small>
+    </span>
+    <span class="msg-row-meta">
+      {% if t.needs_human and user.role != 'customer' %}<span class="status-badge cancelled">Cần bạn trả lời</span>{% elif t.mode == 'human' %}<span class="status-badge confirmed">Người thật</span>{% else %}<span class="status-badge">Tự động</span>{% endif %}
+      {% if t.unread %}<b class="msg-unread" aria-label="{{ t.unread }} tin chưa đọc">{{ t.unread }}</b>{% endif %}
+      <time>{{ t.last_message_at|date:'H:i d/m' }}</time>
+    </span>
+  </a>
+  {% empty %}
+  <div class="empty-state"><span><i data-lucide="message-circle"></i></span>{% if user.role == 'customer' %}<h3>Chưa có cuộc trò chuyện nào</h3><p>Mở trang một nhà hàng hoặc đầu bếp và bấm “Nhắn tin” để bắt đầu.</p><a class="btn btn-primary" href="{% url 'restaurants' %}">Xem nhà hàng <i data-lucide="arrow-right"></i></a>{% else %}<h3>Chưa có tin nhắn</h3><p>Khi khách nhắn cho bạn, cuộc trò chuyện hiện ở đây và bạn nhận được thông báo.</p>{% endif %}</div>
+  {% endfor %}
+</div>
+{% if user.role != 'customer' %}</section></div>{% endif %}</div>{% endblock %}

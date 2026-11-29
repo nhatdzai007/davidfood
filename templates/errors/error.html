@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}{{ code }} · {{ title }} — DavidFood{% endblock %}{% block content %}<section class="error-page"><strong>{{ code }}</strong><h1>{{ title }}</h1><p>{{ detail }}</p><a class="btn btn-primary" href="{% url 'home' %}">Về trang chủ <i data-lucide="arrow-right"></i></a></section>{% endblock %}

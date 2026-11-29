@@ -1,0 +1,41 @@
+{% extends 'base.html' %}{% load messaging %}{% block title %}{{ title }} · Tin nhắn · DavidFood{% endblock %}
+{% block content %}<div class="container-wide page-shell msg-page">
+<div class="msg-shell" data-thread data-poll="{% url 'message_poll' thread.pk %}" data-send="{% url 'message_send' thread.pk %}" data-mode-url="{% url 'message_mode' thread.pk %}" data-last="{{ last_id }}" data-side="{{ side }}" data-partner="{{ thread.partner_name }}">
+  <header class="msg-head">
+    <a class="icon-button" href="{% url 'messages' %}" aria-label="Quay lại hộp thư"><i data-lucide="arrow-left"></i></a>
+    <span class="avatar">{{ title|slice:':1'|upper }}</span>
+    <div class="msg-head-name">
+      <strong>{{ title }}</strong>
+      <small data-mode-label>{% if thread.mode == 'auto' %}Trợ lý tự động đang trả lời{% else %}{% if side == 'customer' %}Đang trò chuyện với {{ thread.partner_kind }}{% else %}Bạn đang trả lời trực tiếp{% endif %}{% endif %}</small>
+    </div>
+    <div class="msg-head-actions">
+      {% if side == 'customer' %}
+      <button type="button" class="btn btn-outline btn-sm" data-mode="human" {% if thread.mode == 'human' %}hidden{% endif %}><i data-lucide="user-round"></i>Gặp người thật</button>
+      <button type="button" class="btn btn-outline btn-sm" data-mode="auto" {% if thread.mode == 'auto' %}hidden{% endif %}><i data-lucide="bot"></i>Trả lời tự động</button>
+      {% if thread.restaurant %}<a class="btn btn-white btn-sm" href="{% url 'restaurant_detail' thread.restaurant.slug %}">Xem quán</a>{% else %}<a class="btn btn-white btn-sm" href="{% url 'chef_detail' thread.chef.slug %}">Xem đầu bếp</a>{% endif %}
+      {% else %}
+      <button type="button" class="btn btn-primary btn-sm" data-mode="human" {% if thread.mode == 'human' %}hidden{% endif %}><i data-lucide="hand"></i>Tiếp quản</button>
+      <button type="button" class="btn btn-outline btn-sm" data-mode="auto" {% if thread.mode == 'auto' %}hidden{% endif %}><i data-lucide="bot"></i>Bật trả lời tự động</button>
+      {% endif %}
+    </div>
+  </header>
+  {% if side == 'partner' %}<p class="msg-hint" data-need-human {% if not thread.needs_human %}hidden{% endif %}><i data-lucide="bell-ring"></i> Khách đang cần bạn trả lời trực tiếp.</p>{% endif %}
+  <ol class="msg-list" data-list aria-live="polite">
+    {% for m in items %}
+    <li class="msg msg-{{ m.kind }}{% if m.kind == side %} mine{% endif %}" data-id="{{ m.pk }}">
+      {% if m.kind == 'system' %}<p>{{ m.body }}</p>{% else %}
+      <div class="msg-bubble">{% if m.kind == 'bot' %}<span class="msg-tag">Tự động</span>{% endif %}{{ m.body|linkpaths }}</div>
+      <time>{% if m.kind == 'bot' %}Trợ lý của {{ thread.partner_name }} · {% elif m.kind == 'partner' and side == 'customer' %}{{ thread.partner_name }} · {% endif %}{{ m.created_at|date:'H:i d/m' }}</time>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="msg-typing" data-typing hidden><span></span><span></span><span></span> Đang soạn tin…</p>
+  <form class="msg-form" method="post" action="{% url 'message_send' thread.pk %}" data-form>{% csrf_token %}
+    <label class="visually-hidden" for="msgBody">Tin nhắn</label>
+    <textarea id="msgBody" name="body" rows="1" maxlength="1000" required placeholder="{% if side == 'customer' %}Nhắn cho {{ thread.partner_name }}…{% else %}Trả lời khách (gửi là tiếp quản)…{% endif %}"></textarea>
+    <button class="btn btn-primary" aria-label="Gửi"><i data-lucide="send"></i></button>
+  </form>
+  {% if side == 'customer' %}<div class="msg-quick" data-quick>{% if thread.restaurant %}<button type="button">Quán mở cửa đến mấy giờ?</button><button type="button">Có món gì ngon?</button><button type="button">Phí giao bao nhiêu?</button><button type="button">Đơn của tôi tới đâu rồi?</button>{% else %}<button type="button">Giá các gói thế nào?</button><button type="button">Thứ 7 này đầu bếp rảnh không?</button><button type="button">Đầu bếp nấu món gì?</button><button type="button">Có đi chợ giúp không?</button>{% endif %}</div>{% endif %}
+</div>
+</div>{% endblock %}
+{% block scripts %}{% load static %}<script src="{% static 'js/messages.js' %}"></script>{% endblock %}

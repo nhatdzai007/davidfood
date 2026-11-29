@@ -1,0 +1,30 @@
+{% load static %}<div class="modal fade loc-modal" id="locationModal" tabindex="-1" aria-labelledby="locationTitle" aria-hidden="true" data-location-picker data-leaflet-js="{% static 'vendor/leaflet.js' %}" data-leaflet-css="{% static 'vendor/leaflet.css' %}" data-default-lat="21.0285" data-default-lng="105.8542"><div class="modal-dialog modal-dialog-centered modal-fullscreen-sm-down"><div class="modal-content">
+<section class="loc-view" data-view="list">
+  <div class="loc-head"><div><h5 id="locationTitle">Giao đến đâu?</h5><p>Chọn địa chỉ để xem quán gần và phí giao chính xác.</p></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div>
+  <div class="loc-search"><i data-lucide="search"></i><input type="search" data-loc-query id="locQuery" placeholder="Tìm tên đường, tòa nhà, địa điểm…" autocomplete="off" spellcheck="false" aria-label="Tìm địa chỉ"><button type="button" class="loc-clear" data-loc-clear hidden aria-label="Xóa nội dung tìm"><i data-lucide="x"></i></button></div>
+  <div class="loc-body">
+    <ul class="loc-list loc-results" id="locResults" data-loc-results role="listbox" aria-label="Gợi ý địa chỉ" hidden></ul>
+    <div data-loc-home>
+      <button type="button" class="loc-row loc-row-primary" data-loc-gps><span class="loc-ico"><i data-lucide="locate-fixed"></i></span><span class="loc-text"><b>Dùng vị trí hiện tại</b><small data-loc-current>Định vị nhanh bằng GPS hoặc Wi‑Fi của thiết bị</small></span><span class="loc-spinner" aria-hidden="true"></span></button>
+      <p class="location-help" data-location-help role="status" aria-live="polite"></p>
+      <button type="button" class="loc-row" data-loc-open-map><span class="loc-ico"><i data-lucide="map"></i></span><span class="loc-text"><b>Chọn trên bản đồ</b><small>Kéo bản đồ để ghim đúng cổng nhà, tòa nhà</small></span><i data-lucide="chevron-right" class="loc-chevron"></i></button>
+      <div data-loc-saved-section hidden><h6 class="loc-section">Địa chỉ đã lưu</h6><div class="loc-list" data-loc-saved></div></div>
+      <div data-loc-recent-section hidden><h6 class="loc-section">Tìm gần đây</h6><div class="loc-list" data-loc-recent></div></div>
+      <div class="loc-footer-links"><a href="{% url 'nearby_map' %}"><i data-lucide="store"></i>Bản đồ quán quanh đây</a>{% if user.is_authenticated and can_order %}<a href="{% url 'addresses' %}"><i data-lucide="notebook-pen"></i>Quản lý sổ địa chỉ</a>{% endif %}</div>
+    </div>
+  </div>
+</section>
+<section class="loc-view loc-map-view" data-view="map" hidden>
+  <div class="loc-map-frame" data-pin-frame>
+    <div class="loc-map" data-loc-map role="application" aria-label="Bản đồ chọn vị trí, kéo để di chuyển ghim"></div>
+    <div class="loc-pin" aria-hidden="true"><svg viewBox="0 0 40 52" width="40" height="52"><path d="M20 1C9.5 1 1 9.4 1 19.8 1 33.6 20 51 20 51s19-17.4 19-31.2C39 9.4 30.5 1 20 1z" fill="#ff6b35" stroke="#fff" stroke-width="2"/><circle cx="20" cy="19.5" r="7" fill="#fff"/></svg><span class="loc-pin-shadow"></span></div>
+    <button type="button" class="loc-map-btn loc-back" data-loc-back aria-label="Quay lại danh sách"><i data-lucide="arrow-left"></i></button>
+    <button type="button" class="loc-map-btn loc-fab" data-loc-map-gps aria-label="Về vị trí hiện tại của tôi"><i data-lucide="locate-fixed"></i></button>
+    <div class="loc-hint"><i data-lucide="move"></i>Di chuyển bản đồ để đặt ghim</div>
+  </div>
+  <div class="loc-sheet">
+    <div class="loc-place"><span class="loc-ico"><i data-lucide="map-pin"></i></span><span class="loc-text"><b data-loc-place-title>Đang xác định địa chỉ…</b><small data-loc-place-sub></small></span></div>
+    <button type="button" class="btn btn-primary w-100 loc-confirm" data-loc-confirm disabled>Giao đến vị trí này</button>
+  </div>
+</section>
+</div></div></div>{% if user.is_authenticated and can_order %}{{ saved_places|json_script:"savedPlaces" }}{% endif %}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="dishes" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_dishes">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="vn.davidfood.app"
+            android:targetClass="vn.davidfood.app.MainActivity">
+            <extra android:name="path" android:value="mon-an/" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="chefs" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_chefs">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="vn.davidfood.app"
+            android:targetClass="vn.davidfood.app.MainActivity">
+            <extra android:name="path" android:value="dau-bep/" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="orders" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_orders">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="vn.davidfood.app"
+            android:targetClass="vn.davidfood.app.MainActivity">
+            <extra android:name="path" android:value="don-hang-cua-toi/" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="server" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_server">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="vn.davidfood.app"
+            android:targetClass="vn.davidfood.app.SettingsActivity" />
+    </shortcut>
+</shortcuts>

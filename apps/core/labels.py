@@ -1,0 +1,15 @@
+LABELS = {
+    'owner': 'Chủ nhà hàng', 'user': 'Người dùng', 'name': 'Tên', 'slug': 'Đường dẫn', 'image': 'Ảnh minh họa',
+    'photo': 'Tải ảnh', 'description': 'Mô tả', 'restaurant': 'Nhà hàng', 'category': 'Danh mục', 'dish': 'Món ăn',
+    'chef': 'Đầu bếp', 'package': 'Gói dịch vụ', 'code': 'Mã', 'status': 'Trạng thái', 'role': 'Vai trò',
+    'approval': 'Phê duyệt', 'is_active': 'Tài khoản hoạt động', 'created_at': 'Ngày tạo', 'updated_at': 'Cập nhật lúc',
+    'reference': 'Mã giao dịch', 'method': 'Phương thức', 'amount': 'Số tiền', 'body': 'Nội dung', 'link': 'Liên kết',
+    'read': 'Đã đọc', 'title': 'Tiêu đề', 'kind': 'Loại', 'value': 'Giá trị', 'active': 'Đang áp dụng', 'position': 'Thứ tự',
+    'subtitle': 'Mô tả phụ', 'color': 'Màu nền', 'key': 'Khóa cấu hình', 'response': 'Phản hồi', 'visible': 'Công khai',
+    'reviewed_at': 'Thời gian duyệt', 'reviewed_by': 'Người duyệt', 'actor': 'Người thực hiện', 'action': 'Hành động',
+    'object_type': 'Loại đối tượng', 'object_id': 'Mã đối tượng', 'detail': 'Chi tiết', 'booking': 'Lịch đầu bếp',
+    'order': 'Đơn hàng', 'payment': 'Thanh toán', 'assigned_at': 'Nhận đơn lúc', 'delivered_at': 'Giao xong lúc',
+    'arrived_at': 'Đến nhà hàng lúc', 'latitude': 'Vĩ độ', 'longitude': 'Kinh độ', 'signature_dishes': 'Món sở trường',
+    'districts': 'Khu vực phục vụ', 'district': 'Khu vực', 'recipient': 'Người nhận', 'email': 'Email', 'phone': 'Điện thoại',
+    'stars': 'Số sao', 'content': 'Nội dung', 'total': 'Tổng tiền', 'price': 'Giá', 'version': 'Phiên bản',
+}

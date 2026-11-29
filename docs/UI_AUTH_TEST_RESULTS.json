@@ -1,0 +1,590 @@
+[
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/tai-khoan/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/gio-hang/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/thanh-toan/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/don-hang/10/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/dat-dau-bep/dau-bep-a/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "customer",
+    "path": "/lich-dat/4/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "restaurant",
+    "path": "/quan-ly-nha-hang/thuc-don/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/lich/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "chef",
+    "path": "/quan-ly-dau-bep/goi-dich-vu/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "shipper",
+    "path": "/giao-hang/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 360,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 375,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 1366,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/",
+    "width": 1920,
+    "overflow": false
+  },
+  {
+    "role": "admin",
+    "path": "/quan-tri/quan-ly/order/",
+    "width": 1920,
+    "overflow": false
+  }
+]

@@ -1,0 +1,2795 @@
+{
+  "timestamp": "2026-11-29T23:34:11.520912",
+  "backend": "MySQL 8.0.44",
+  "python": "3.12.0",
+  "django": "5.2.18",
+  "total": 557,
+  "failed": 0,
+  "cases": [
+    {
+      "id": "tests.test_accounts.AccountTests.test_address_delete_idor_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_address_idor_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_admin_approval_enables_partner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_bad_email_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_bad_phone_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_csrf_required_for_approval",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_csrf_required_for_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_customer_cannot_approve_partner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_customer_registration_creates_preferences",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_disabled_login_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_disabled_login_wrong_password_stays_generic",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_duplicate_email_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_duplicate_phone_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_email_login",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_email_login_case_insensitive",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_invalid_approval_decision",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_login_logout_http",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_logout_get_not_allowed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_partner_registration_pending",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_password_is_hashed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_password_mismatch_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_password_reset_emits_local_mail",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_preferences_budget_positive",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_profile_cannot_change_role",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_registration_cannot_grant_admin",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_short_password_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_unknown_email_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_accounts.AccountTests.test_wrong_password_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.AdminChartTests.test_admin_dashboard_has_monthly_customer_and_top_restaurant_charts",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.AdminChartTests.test_cancelled_orders_are_not_revenue",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_cannot_move_another_chefs_day_off",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_drop_token_adds_day_off_and_keeps_month",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_invalid_month_falls_back_to_current",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_month_grid_shows_bookings_and_days_off",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_move_day_off",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_move_rejects_past_booked_and_duplicate_dates",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefCalendarTests.test_move_requires_post_and_chef_role",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefFilterTests.test_filters_survive_pagination_links",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefFilterTests.test_free_on_date_excludes_day_off_booked_and_non_working_chefs",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefFilterTests.test_past_or_invalid_date_is_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.ChefFilterTests.test_sorting_and_rating_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.DatabaseHistoryStoreTests.test_history_is_persisted_trimmed_and_hashed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.DatabaseHistoryStoreTests.test_old_sessions_are_purged",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.RestaurantFilterTests.test_cuisine_and_name_sort",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.RestaurantFilterTests.test_min_rating_without_reviews",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_advanced_features.RestaurantFilterTests.test_open_now_hides_closed_or_paused_restaurants",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_apk_download",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_apk_missing_is_404",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_footer_links_app_page",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_inside_app_page_says_so",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_local_address_warns_phone_cannot_reach_it",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_page_links_app_to_the_server_it_was_opened_on",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_app_download.AppDownloadPageTests.test_page_without_apk_explains_how_to_build",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_bad_request_resets_context_instead_of_failing_forever",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_changed_prompt_starts_a_fresh_model_context",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_concurrent_turn_is_not_merged",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_daily_limit_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_history_is_append_only_across_turns",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_last_step_is_steered_by_text_not_tool_choice",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_no_fallback_param_for_models_without_it",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_propose_add_to_cart_only_shows_a_button",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_refusal_and_empty_answers_are_not_saved",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_tool_roundtrip_streams_answer_and_persists_history",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_unparseable_tool_json_is_retried_then_gives_up_without_saving",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_unsigned_thinking_block_is_never_stored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.AIChatTests.test_usage_counts_fallback_iterations_and_aborted_steps",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_add_cart_json_branch_for_the_chat",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_conversation_belongs_to_one_account",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_guest_chat_is_not_handed_to_the_next_login",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_guest_limit_is_per_ip_not_per_session",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_history_does_not_create_sessions",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_turn_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_validation_and_limits",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatSecurityTests.test_widget_rendered",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_input_validation",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_private_tools_need_login_and_only_show_own_orders",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_recommend_meal_uses_children_portions",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_search_returns_only_sellable_dishes_with_links",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_store_info_and_chef_tools",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.ChatToolTests.test_unavailable_dish_cannot_be_proposed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FallbackEchoTests.test_internal_blocks_before_last_fallback_are_dropped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FallbackEchoTests.test_no_fallback_keeps_everything",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_allergen_question",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_answers_without_any_api_call",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_browser_gps_is_used_for_nearby_places_but_not_stored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_invalid_location_is_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_nearby_answer_comes_with_a_mini_map",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_order_a_dish_shows_button_only",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_order_lookup_and_promotions",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_orders_need_login",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_parsers",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_people_and_budget_use_recommendation_with_children",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_unknown_question_gets_menu",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat.FreeModeTests.test_vegetarian_and_price_filters",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_add_cart_persisted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_cart_options_price",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_cart_subtotal",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_creates_snapshots_and_clears_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_deducts_stock",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_empty_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_foreign_address_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_foreign_token_denied",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_idempotent_token",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_options_snapshot",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_radius_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_reprices_server_side",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_stock_rechecked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_checkout_unavailable_option_rechecked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_closed_restaurant_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_delete_cart_item",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_distinct_options_separate_items",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_excess_quantity_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_foreign_option_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_negative_quantity_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_old_order_snapshot_unchanged",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_other_restaurant_replace",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_other_restaurant_requires_confirmation",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_same_cart_item_merges",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_sold_out_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_unapproved_restaurant_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_unavailable_dish_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_unknown_payment_method_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_update_quantity",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CartCheckoutTests.test_zero_quantity_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_checkout_page_shows_total_and_qr",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_qr_amount_and_memo_match_placed_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_qr_only_for_bank_transfer_with_address",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_quote_endpoint",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_total_without_voucher",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_unknown_voucher_keeps_total",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.CheckoutQuoteTests.test_voucher_lowers_total",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.FloatingCartTests.test_adding_several_dishes_stays_on_page_and_reports_the_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.FloatingCartTests.test_cart_bar_on_pages_but_not_on_cart_or_checkout",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.FloatingCartTests.test_other_restaurant_asks_before_emptying_the_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.FloatingCartTests.test_partners_get_no_cart_bar",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.PaymentOptionTests.test_checkout_offers_cash_and_bank_transfer_as_cards",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.PaymentOptionTests.test_demo_wallet_off_by_default",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.PaymentOptionTests.test_static_qr_fallback_and_bank_name",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_cancel_paid_order_refunds_demo",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_cod_cannot_simulate_wallet",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_delivery_base_fee",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_delivery_extra_distance",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_expired_voucher_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_fixed_discount_capped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_future_voucher_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_haversine_identical_points_zero",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_haversine_known_distance",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_inactive_voucher_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_new_customer_voucher",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_payment_failure_saved_and_retry",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_payment_foreign_user_denied",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_payment_success_saved",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_percentage_discount",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_shipping_discount",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_success_payment_cannot_repeat",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_unknown_voucher_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_unpaid_order_cannot_be_accepted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_voucher_minimum_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_voucher_per_customer_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_voucher_total_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_commerce.VoucherPaymentTests.test_voucher_wrong_restaurant",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_dish_distance_sort_uses_current_position",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_header_reflects_current_location",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_home_restaurants_follow_the_visitor",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_no_position_means_no_distance_sort_instead_of_a_fixed_default",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_restaurants_nearest_first_with_distance",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CurrentLocationListsTests.test_saved_address_is_the_fallback_for_customers",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.SecurityHeaderTests.test_permissions_policy_and_error_title",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.BounceTests.test_changing_email_clears_the_bounce",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.BounceTests.test_find_bounce_reads_the_delivery_report",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.BounceTests.test_refused_at_send_time_shows_email_does_not_exist",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.BounceTests.test_status_endpoint_reports_a_bounce",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxCheckAtSignUpTests.test_probes_are_rate_limited_per_visitor",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxCheckAtSignUpTests.test_sign_up_with_missing_mailbox_is_refused",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_change_email_still_checked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_change_mistyped_email",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_code_page_labels",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_confirmed_email_and_phone_stay_taken",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_expired_code_is_refused",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_invalid_email_is_rejected_at_sign_up",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_link_verifies",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_login_is_blocked_until_verified",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_page_without_pending_account_goes_to_login",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_register_sends_code_and_link_but_does_not_log_in",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_resend_is_throttled_and_replaces_the_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_right_code_verifies_and_logs_in",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_tampered_link_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_unconfirmed_sign_up_does_not_keep_the_email",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_unverified_customer_cannot_checkout",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_verified_accounts_log_in_normally",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.SignUpVerificationTests.test_wrong_codes_are_limited",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.HanoiRefreshTests.test_bookings_follow_customer_address",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.HanoiRefreshTests.test_cleans_old_duplicated_ward_and_brand",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.HanoiRefreshTests.test_dry_run_writes_nothing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.HanoiRefreshTests.test_moves_saigon_rows_and_keeps_hanoi_rows",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.HanoiRefreshTests.test_saigon_dish_names_are_renamed_with_order_snapshots",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_hanoi_refresh.ImageCreditsPageTests.test_credits_page_lists_licences",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.PublicFactsTests.test_api_context_never_contains_personal_data",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.RulesModeDoneTests.test_done_carries_mode_and_no_usage",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_add_to_cart_card_still_shown",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_all_slots_busy_falls_back_without_calling",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_failure_falls_back_to_rule_answer_with_notice",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_history_is_resent",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_history_reports_backend",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_keep_alive_status_while_waiting",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_llm_answer_with_usage",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_skipped_call_does_not_extend_the_skip",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_slot_is_released_after_the_call",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.WidgetLocalModeTests.test_staff_also_get_the_operator_detail",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.AddressBookMapTests.test_coordinates_are_hidden_fields_filled_by_the_map",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeoEndpointTests.test_rate_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeoEndpointTests.test_search_and_reverse_endpoints",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeocodingTests.test_everything_down_returns_empty_lists",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeocodingTests.test_reverse_prefers_street_over_street_furniture",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeocodingTests.test_reverse_uses_arcgis_when_nominatim_budget_is_taken",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeocodingTests.test_search_falls_back_to_arcgis_and_ignores_short_queries",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.GeocodingTests.test_search_uses_photon_dedupes_and_cleans_district",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.HeaderLabelTests.test_header_shows_picked_address_escaped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.HeaderLabelTests.test_label_without_position_is_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_location_picker.HeaderLabelTests.test_saved_addresses_reach_the_picker_for_customers_only",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_delivery_fee_and_vouchers",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_dish_not_on_this_menu_is_a_clear_no",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_dish_price_and_link",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_greeting_hours_and_address",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_ingredients_with_allergen_warning",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_order_status_uses_this_customer_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_says_honestly_it_is_automatic",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.AutoReplyTests.test_unknown_question_escalates_but_stays_auto",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.ChefAutoReplyTests.test_busy_slot_is_reported",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.ChefAutoReplyTests.test_packages_and_schedule",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_back_to_auto",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_complaint_goes_to_a_person_right_away",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_customer_asks_for_a_person",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_partner_is_notified_once_per_unread_burst",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_partner_reply_takes_over_and_notifies_customer",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.HandOverTests.test_validation",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_json_send_and_poll",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_message_text_is_escaped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_only_the_two_sides_can_open_it",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_pages_render_with_links_and_unread",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_partners_cannot_start_conversations",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_messaging.PrivacyAndPagesTests.test_start_reuses_one_thread_per_partner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ChatNearbyOutageTests.test_free_assistant_says_the_map_servers_are_down",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_detail_page_shows_badge_and_no_ordering",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_dry_run_writes_nothing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_import_is_idempotent",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_imports_real_places_as_listing_only",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_relocate_demo_moves_saigon_seed_data_to_hanoi",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_relocate_runs_even_when_osm_is_unreachable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.ImportRealRestaurantsTests.test_slug_fits_and_district_is_normalised",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_api_rate_limit_per_ip",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_nearby_viewers_and_radii_share_one_upstream_request",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_overpass_error_remark_counts_as_failure",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_partial_photon_answer_is_not_kept_as_stale_copy",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_photon_breaker_trips_on_first_overload",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyCachingTests.test_upstream_budget_falls_back_to_snapshot_or_error",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_cuisine_guessed_from_name",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_failed_overpass_is_skipped_for_a_while",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_map_page_locates_the_visitor_without_a_fixed_default",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_photon_fallback_when_overpass_is_down",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_places_sorted_by_distance_and_suggest_dishes",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_rejects_invalid_coordinates",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_reports_error_without_crashing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_serves_stale_copy_when_everything_is_down",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.NearbyTests.test_snapshot_used_offline_only_inside_its_area",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.WideSnapshotTests.test_already_covered_area_is_not_fetched_again",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_nearby.WideSnapshotTests.test_partial_run_is_kept_and_resumed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_cancel_after_transfer_asks_admin_to_refund",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_cannot_fake_success_on_real_transfer",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_not_received_lets_customer_report_again",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_only_admin_confirms_transfer",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_order_page_shows_qr",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_qr_hidden_without_bank_account",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_report_then_admin_confirms_before_restaurant_accepts",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.BankTransferTests.test_transfer_info_has_amount_and_order_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.ChefOfferAndVegetarianTests.test_chef_list_filters_vegetarian_type",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.ChefOfferAndVegetarianTests.test_dish_page_shows_offer",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.ChefOfferAndVegetarianTests.test_offer_compares_cost_for_people",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.ChefOfferAndVegetarianTests.test_signature_dish_chef_preferred",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.ChefOfferAndVegetarianTests.test_vegetarian_dish_only_offers_vegetarian_chefs",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.DinnerAfterLunchTests.test_heavy_lunch_suggests_light_dinner_from_other_category",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.DinnerAfterLunchTests.test_no_lunch_no_suggestion",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.DinnerAfterLunchTests.test_pages_show_dinner_block",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.GroupOrderTests.test_assign_existing_items_then_split_bill",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.GroupOrderTests.test_cart_page_offers_one_click_add_for_next_person",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.GroupOrderTests.test_copy_person_and_suggest_next",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_new_features.GroupOrderTests.test_same_dish_for_two_people_kept_separate_and_snapshotted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_adding_a_suggestion_keeps_one_restaurant_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_cart_suggests_sides_from_the_same_restaurant",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_dish_page_offers_more_from_this_restaurant",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_empty_cart_has_no_suggestions",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_selector_same_restaurant_only_and_available",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_order_more.OrderMoreTests.test_similar_dishes_now_come_from_other_restaurants",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_booking_receipt_hidden_from_other_chef",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_booking_receipt_with_and_without_quote",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_customer_downloads_own_invoice",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_invoice_hidden_from_other_customer_and_other_restaurant",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_invoice_requires_login",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_invoice_text_keeps_vietnamese",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_report_pdf_for_partners_and_admin",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_report_pdf_forbidden_for_customer",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PdfExportTests.test_restaurant_and_admin_can_download_invoice",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PwaTests.test_manifest_lists_installable_icons",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PwaTests.test_offline_page_has_no_personal_data",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PwaTests.test_pages_link_manifest",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PwaTests.test_service_worker_served_from_root_and_never_caches_pages",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_pdf.PwaTests.test_service_worker_works_with_hashed_static_files",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_admin_financial_crud_blocked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_cart_item_owner_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_chef_cannot_view_other_booking",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_chef_denied_admin_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_chef_denied_delivery_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_chef_denied_restaurant_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_chef_denied_restaurant_menu",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_cannot_view_other_booking",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_cannot_view_other_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_checkout_http_flow",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_denied_admin_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_denied_chef_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_denied_delivery_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_customer_denied_restaurant_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_account",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_admin_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_bookings",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_cart",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_chef_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_delivery_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_orders",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_guest_redirected_restaurant_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_json_order_endpoint_checks_owner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_locked_session_cannot_access",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_mark_all_notifications_only_own",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_mutation_get_not_allowed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_notification_owner_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_pending_partner_blocked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_public_chef_detail_renders",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_public_dish_detail_renders",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_public_home_renders",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_restaurant_cannot_edit_other_dish",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_restaurant_cannot_view_other_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_restaurant_denied_admin_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_restaurant_denied_chef_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_restaurant_denied_delivery_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_search_keyword",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_search_price_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_search_price_sort",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_search_restaurant_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_shipper_denied_admin_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_shipper_denied_chef_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_shipper_denied_restaurant_dashboard",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_permissions.ObjectPermissionTests.test_shipper_denied_restaurant_menu",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ChefBusyTests.test_check_free_slot",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ChefBusyTests.test_check_reports_busy_slot_with_the_day_schedule",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ChefBusyTests.test_requested_only_bookings_do_not_block",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ChefBusyTests.test_service_raises_busy_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ChefBusyTests.test_submit_on_busy_time_shows_message_next_to_time_field",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_admin_names_are_readable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_header_uses_default_address",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_logged_in_user_skips_login_form",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_min_value_message_has_no_stray_space",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_partner_header_has_no_delivery_picker_or_newcomer_banner",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_password_too_short_in_vietnamese",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_pending_booking_says_waiting_for_quote",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_profile_forms_do_not_ask_for_image_paths",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_review_and_complaint_forms_have_distinct_ids",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.DisplayFixTests.test_weekdays_have_names",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.MoneyFormatTests.test_vietnamese_thousands_separator",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.NoDefaultPositionTests.test_address_page_does_not_start_at_greenwich",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.NoDefaultPositionTests.test_new_address_needs_a_real_pin",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.OrderCrossRoleNotificationTests.test_restaurant_and_shipper_follow_the_delivery",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.OrderCrossRoleNotificationTests.test_shippers_in_the_area_are_told_when_an_order_is_ready",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_add_to_cart_hidden_for_partners",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_chef_booking_buttons_only_for_customers",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_chef_has_no_orders_link",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_customer_keeps_cart_and_support_links",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_partners_do_not_see_customer_only_links",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNavigationTests.test_rejected_partner_is_told_so",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNotificationTests.test_new_booking_reaches_chef",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNotificationTests.test_new_order_reaches_restaurant_list_and_live_toast",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNotificationTests.test_other_restaurant_gets_nothing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.PartnerNotificationTests.test_page_carries_role_for_poll_speed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ReviewDisplayTests.test_existing_review_is_shown_and_editable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_qa_fixes.ShipperLimitTests.test_shipper_cannot_hold_more_than_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_avoid_allergen_hard_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_avoid_unknown_ingredients_excluded",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_budget_hard_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_budget_per_person",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_calorie_limit_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_child_portion_configurable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_children_count_as_half_portion",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_closed_restaurant_excluded",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_component_scores_normalized",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_empty_when_no_budget_match",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_feedback_affects_next_ranking",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_guest_cold_start_has_results",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_invalid_criteria_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_menu_estimate_scales_with_children",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_menu_estimate_within_budget",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_missing_calories_not_claimed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_missing_location_does_not_assume_demo_city",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_preference_avoid_persisted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_preference_category_affects_score",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_query_and_results_persist",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_scores_ranked",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_too_many_children_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_unavailable_dish_excluded",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_unknown_ingredients_warning",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_user_location_filters_distant_restaurants",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_recommendations.RecommendationTests.test_vegetarian_hard_filter",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_almost_there_notification_fires_once_within_300_m",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_customer_notifications_name_the_shipper_and_the_step",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_customer_sees_position_distance_and_eta",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_gps_chip_only_while_delivering",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_invalid_coordinates_and_other_roles_are_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_no_tracking_before_a_shipper_or_after_delivery",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_old_position_is_marked_stale",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_other_customers_cannot_read_the_position",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_tracking.ShipperLocationTests.test_position_is_not_kept_while_idle",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_banner_external_script_link_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_dayoff_cannot_override_confirmed_booking",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_nan_system_setting_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_negative_system_setting_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_non_numeric_system_setting_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_upload_script_not_image",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_validation.ValidationTests.test_upload_valid_png",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_cart_page_shows_best_voucher",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_checkout_quote_lists_vouchers_and_explains_the_applied_one",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_codes_the_customer_cannot_use_are_hidden",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_grouped_amounts_and_best_per_group",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_headline_and_terms",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_promotions_page_shows_percent_and_cap",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherOptionTests.test_reasons_when_not_usable_yet",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_checkout_records_each_voucher",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_checkout_rejects_unusable_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_order_page_lists_every_code",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_second_code_of_a_group_replaces_the_first",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_three_codes_stack",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_voucher_options.VoucherStackingTests.test_unusable_code_is_explained_and_others_kept",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_adjacent_bookings_allowed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_children_count_toward_package_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_creates_history",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_day_off_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_district_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_invalid_state_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_low_budget_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_outside_working_hours",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_past_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_people_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_short_lead_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_stores_children",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_booking_unapproved_chef_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_chef_cannot_self_confirm_completion",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_chef_cannot_start_before_appointment",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_confirmed_booking_blocks_overlap",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_customer_supplies_ingredients_zero_fee",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_entire_booking_workflow",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_negative_quote_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_other_chef_cannot_quote",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_other_customer_cannot_confirm",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_quote_breakdown_total",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_quote_total_negative_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_quote_version_history",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_request_quote_revision",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.BookingWorkflowTests.test_stale_quote_confirmation_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_cancel_order_restores_stock",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_complaint_foreign_transaction_denied",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_complaint_persisted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_customer_cannot_accept_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_customer_cannot_cancel_preparing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_entire_order_workflow",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_order_cannot_skip_states",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_other_customer_cannot_cancel",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_other_restaurant_cannot_accept",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_reject_order_restores_stock",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_revenue_completed_from_database",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_revenue_excludes_cancelled",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_review_completed_order",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_review_other_customers_order_denied",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_review_outside_star_range",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_review_unfinished_order_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_review_updated_without_duplicate",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_shipper_claim_unique",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_shipper_district_enforced",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_unassigned_shipper_cannot_update",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_unavailable_shipper_cannot_claim",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_workflows.OrderWorkflowTests.test_unready_order_cannot_claim",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.BuildMessagesTests.test_json_phrase_never_leaves",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.BuildMessagesTests.test_order_with_context",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.BuildMessagesTests.test_without_context",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.ChatServiceTests.test_history_is_trimmed_and_sessions_are_separate",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.ChatServiceTests.test_stores_only_successful_turns",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.HistoryStoreTests.test_evicts_least_recently_used_session",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.HistoryStoreTests.test_per_session_cap_and_copies",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.SystemPromptTests.test_missing_or_unsafe_prompt_is_a_config_error",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.SystemPromptTests.test_project_prompt_loads",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.TrimHistoryTests.test_does_not_mutate_input",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.TrimHistoryTests.test_edge_cases",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_chat_service.TrimHistoryTests.test_keeps_last_messages_and_starts_with_user",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_concurrency.ConcurrencyTests.test_last_stock_cannot_be_oversold",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_concurrency.ConcurrencyTests.test_last_voucher_use_atomic",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_concurrency.ConcurrencyTests.test_two_overlapping_booking_confirmations",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_concurrency.ConcurrencyTests.test_two_shippers_only_one_claim",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CookieParsingTests.test_invalid_values_are_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_current_location.CookieParsingTests.test_valid_and_rounded",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_axes_uses_the_same_address",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_missing_or_invalid_header_falls_back_to_remote_addr",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_one_proxy_uses_right_most_entry",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_rate_limit_key_groups_ipv6_by_64",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_two_proxies_skip_the_trusted_hop",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.ClientIpTests.test_without_proxy_header_is_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.MediaUrlTests.test_error_templates_exist",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.MediaUrlTests.test_production_leaves_media_to_nginx",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.MediaUrlTests.test_serve_media_for_demo",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.SecretKeyGuardTests.test_non_boolean_debug_from_tools_is_ignored",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.SecretKeyGuardTests.test_os_environment_wins_over_dotenv_and_production_defaults",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.SecretKeyGuardTests.test_placeholders_and_short_keys_are_insecure",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_deployment.SecretKeyGuardTests.test_production_refuses_placeholder_key",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_dns_outage_does_not_block_sign_up",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_domain_with_mx_is_accepted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_domain_without_mx_but_with_address_is_accepted",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_missing_domain_is_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_null_mx_and_no_address_are_rejected",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailDomainTests.test_results_are_cached",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailFormatTests.test_invalid_addresses",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailFormatTests.test_typos_and_disposable",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.EmailFormatTests.test_valid_addresses",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_blocked_port_25_steps_aside_quickly",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_catch_all_server_is_unknown_not_exists",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_existing_mailbox_passes",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_missing_mailbox_says_email_does_not_exist",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_policy_refusal_is_not_reported_as_missing",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_email_verification.MailboxProbeTests.test_probe_can_be_skipped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_504_twice_is_a_timeout",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_each_error_kind_has_its_message",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_empty_content_is_an_error",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_gives_up_after_one_retry",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_missing_usage_counts_as_zero",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_no_retry_on_client_errors_and_connection_problems",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_retries_once_on_500_and_504",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_stream_is_never_requested",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.ChatTests.test_success_is_parsed",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.HealthTests.test_bad_answers_are_not_ok",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.HealthTests.test_ok",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.HealthTests.test_refused",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_client.HealthTests.test_root_strips_v1",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_integration.ClaudeServerIntegrationTests.test_one_short_vietnamese_message",
+      "status": "SKIP",
+      "detail": "claude-server không chạy ở http://localhost:3100"
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_errors_map_to_status_and_vietnamese_message",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_failed_turn_is_not_stored_and_down_server_is_skipped",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_get_is_not_allowed_and_input_is_validated",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_history_is_bound_to_the_caller",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_rate_limit",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_reply_usage_and_history",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_rules_mode_answers_with_facts",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiChatTests.test_success_clears_login_memo",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiHealthTests.test_local_ok_and_down",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiHealthTests.test_rules_mode",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    },
+    {
+      "id": "tests.test_llm_views.ApiHealthTests.test_up_but_not_logged_in_stays_down",
+      "status": "PASS",
+      "detail": "Kết quả đúng như assertions trong test."
+    }
+  ]
+}

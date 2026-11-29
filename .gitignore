@@ -1,0 +1,23 @@
+.env
+.venv/
+.runtime/
+.cache/
+__pycache__/
+*.pyc
+media/uploads/
+staticfiles/
+test-results/
+.env.*
+!.env.example
+!deploy/.env.production.example
+/backups/
+*.sql.gz
+
+# Reports stay off GitHub: the final report, other students' reports, generated QA reports (Word / PDF)
+*.docx
+*.pdf
+~$*
+# Tool caches, archives, bulky QA evidence (it is inside the QA Word reports)
+.ruff_cache/
+*.tar.gz
+docs/screenshots/roles/

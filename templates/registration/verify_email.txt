@@ -1,0 +1,14 @@
+Xin chào {{ user.full_name }},
+
+Cảm ơn bạn đã đăng ký DavidFood. Mã xác thực email của bạn là:
+
+    {{ code }}
+
+Nhập mã này trên trang xác thực (hiệu lực {{ minutes }} phút), hoặc mở liên kết dưới đây:
+
+{{ link }}
+
+Liên kết có hiệu lực trong {{ days }} ngày. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên DavidFood.
+Nếu bạn không đăng ký tài khoản, hãy bỏ qua email này.
+
+DavidFood — Ngon như cơm nhà

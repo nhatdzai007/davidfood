@@ -1,0 +1,328 @@
+{
+  "checks": 52,
+  "failed": 0,
+  "console_errors": [],
+  "interaction_checks": [
+    "Charts rendered",
+    "Active navigation",
+    "Localized dates and money",
+    "Status filter",
+    "Search and pagination",
+    "Empty state",
+    "Mobile menu, Escape, focus return, backdrop and navigation"
+  ],
+  "viewports": [
+    {
+      "route": "/quan-tri/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/booking/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/order/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/user/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/dish/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/chef/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/complaint/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 360,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 768,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 1024,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/quan-tri/quan-ly/category/them/",
+      "width": 1920,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/lich-dat/80/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/lich-dat/80/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/don-hang/200/",
+      "width": 390,
+      "status": 200,
+      "overflow": false
+    },
+    {
+      "route": "/don-hang/200/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false
+    }
+  ]
+}

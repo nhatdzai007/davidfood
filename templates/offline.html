@@ -1,0 +1,12 @@
+{% load static %}<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FF6B35"><title>Mất kết nối · DavidFood</title>
+<link rel="icon" href="{% static 'images/favicon.svg' %}" type="image/svg+xml">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<style>.offline-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:var(--cream)}.offline-card{max-width:420px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 24px}.offline-card img{width:72px;height:72px;margin-bottom:16px}.offline-card h1{font-size:22px;margin:0 0 8px}.offline-card .btn{margin-top:12px}</style>
+</head><body><main class="offline-page"><div class="offline-card">
+<img src="{% static 'icons/icon-192.png' %}" alt="">
+<h1>Bạn đang ngoại tuyến</h1>
+<p>DavidFood cần Internet để hiển thị món ăn, giá và đơn hàng mới nhất. Kiểm tra Wi-Fi hoặc dữ liệu di động rồi thử lại nhé.</p>
+<button class="btn btn-primary" type="button" onclick="location.reload()">Thử lại</button>
+</div></main></body></html>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash: orange background with the DavidFood chef hat. -->
+    <style name="Theme.DavidFood" parent="Base.Theme.DavidFood">
+        <item name="android:windowSplashScreenBackground">@color/brand_orange</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

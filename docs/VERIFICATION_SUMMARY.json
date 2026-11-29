@@ -1,0 +1,31 @@
+{
+  "backend": {
+    "total": 475,
+    "pass": 474,
+    "skipped": 1,
+    "fail": 0,
+    "run_at": "2026-11-28"
+  },
+  "browser": {
+    "e2e": 12,
+    "responsive_suites": 2,
+    "pass": 14,
+    "fail": 0,
+    "run_at": "2026-11-28"
+  },
+  "page_checks": 127,
+  "responsive_page_viewport_checks": 147,
+  "demo_logins": [
+    "admin",
+    "customer",
+    "restaurant",
+    "chef",
+    "shipper"
+  ],
+  "mysql": "8.0.44",
+  "django": "5.2.18",
+  "python": "3.12.0",
+  "url": "http://127.0.0.1:8000/",
+  "remaining_limits": "Ảnh nhà hàng/đầu bếp dùng chung (135 món đã có ảnh riêng); thanh toán mô phỏng; chưa có GPS shipper thời gian thực.",
+  "page_checks_run_at": "2026-11-28"
+}

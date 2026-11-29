@@ -1,0 +1,97 @@
+{% extends 'base.html' %}{% load static l10n %}
+{% block title %}Quanh đây — DavidFood{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'vendor/leaflet.css' %}"><link rel="stylesheet" href="{% static 'vendor/MarkerCluster.css' %}"><link rel="stylesheet" href="{% static 'vendor/MarkerCluster.Default.css' %}">{% endblock %}
+{% block content %}
+{# unlocalize: the Vietnamese locale would print 21,024114, which JavaScript cannot parse as a number #}
+<div class="nb" data-nearby data-api="{% url 'nearby_api' %}" data-lat="{{ start.lat|unlocalize }}" data-lng="{{ start.lng|unlocalize }}"
+     {% if saved_address %}data-saved-lat="{{ saved_address.lat|unlocalize }}" data-saved-lng="{{ saved_address.lng|unlocalize }}"{% endif %}>
+
+  {# ---------- Step 1: ask for location, the way delivery apps do ---------- #}
+  <section class="nb-gate" data-gate aria-labelledby="nbGateTitle">
+    <div class="nb-gate-card">
+      <div class="nb-gate-art" aria-hidden="true">
+        <span class="nb-ring r1"></span><span class="nb-ring r2"></span><span class="nb-ring r3"></span>
+        <span class="nb-gate-pin"><i data-lucide="map-pin"></i></span>
+        <span class="nb-float f1">🍜</span><span class="nb-float f2">☕</span><span class="nb-float f3">🍔</span><span class="nb-float f4">🍦</span>
+      </div>
+      <h1 id="nbGateTitle">Ăn gì quanh đây?</h1>
+      <p class="nb-gate-lead">Cho phép DavidFood truy cập vị trí để hiện bản đồ và những quán ăn <strong>có thật</strong> gần bạn nhất.</p>
+      <ul class="nb-gate-points">
+        <li><span><i data-lucide="store"></i></span><div><b>Quán thật quanh bạn</b><small>Dữ liệu OpenStreetMap, kèm khoảng cách và chỉ đường</small></div></li>
+        <li><span><i data-lucide="navigation"></i></span><div><b>Tự cập nhật khi bạn di chuyển</b><small>Đi xa hơn 250 m là danh sách làm mới</small></div></li>
+        <li><span><i data-lucide="shield-check"></i></span><div><b>Riêng tư</b><small>Chỉ gửi vị trí làm tròn ~100 m để tìm quán, không lưu vào tài khoản</small></div></li>
+      </ul>
+
+      <div class="nb-gate-actions" data-gate-actions>
+        <button type="button" class="btn btn-primary nb-allow" data-allow><i data-lucide="locate-fixed"></i> Cho phép truy cập vị trí</button>
+        {% if saved_address %}<button type="button" class="nb-alt" data-use-saved><i data-lucide="house"></i><span>Dùng địa chỉ đã lưu<small>{{ saved_address.label }}</small></span></button>{% endif %}
+        <button type="button" class="nb-alt" data-manual><i data-lucide="mouse-pointer-click"></i><span>Tự chọn vị trí trên bản đồ</span></button>
+      </div>
+      <p class="nb-gate-status" data-gate-status role="status" aria-live="polite"></p>
+
+      <div class="nb-help" data-denied hidden>
+        <h2><i data-lucide="lock"></i> Vị trí đang bị chặn</h2>
+        <p>Trình duyệt đã từ chối quyền vị trí cho trang này. Bật lại như sau rồi bấm <b>Thử lại</b> (hoặc dùng các lựa chọn phía trên):</p>
+        <ol>
+          <li><b>Chrome / Edge / Cốc Cốc (máy tính):</b> bấm biểu tượng ổ khóa <i data-lucide="lock-keyhole"></i> bên trái thanh địa chỉ → <i>Quyền</i> → <i>Vị trí</i> → <i>Cho phép</i>.</li>
+          <li><b>Điện thoại Android (Chrome):</b> ⋮ → <i>Cài đặt</i> → <i>Cài đặt trang web</i> → <i>Vị trí</i> → cho phép trang này.</li>
+          <li><b>iPhone (Safari):</b> <i>Cài đặt</i> → <i>Quyền riêng tư &amp; Bảo mật</i> → <i>Dịch vụ định vị</i> → bật, và cho phép <i>Safari</i> “Khi dùng ứng dụng”.</li>
+        </ol>
+        <div class="nb-help-actions"><button type="button" class="btn btn-primary" data-retry>Thử lại</button></div>
+      </div>
+      <div class="nb-help" data-insecure hidden>
+        <h2><i data-lucide="shield-alert"></i> Cần kết nối bảo mật</h2>
+        <p>Trình duyệt chỉ cho lấy vị trí khi trang mở bằng <b>https://</b> hoặc <b>localhost</b>. Bạn vẫn có thể dùng địa chỉ đã lưu hoặc tự chọn vị trí trên bản đồ (các nút phía trên).</p>
+        <p class="nb-help-detail" data-insecure-text></p>
+      </div>
+      <div class="nb-help" data-unavailable hidden>
+        <h2><i data-lucide="satellite-dish"></i> Chưa xác định được vị trí</h2>
+        <p>Bạn đã cho phép, nhưng thiết bị chưa trả về vị trí (thường gặp trên máy tính không có GPS).</p>
+        <p class="nb-help-detail" data-unavailable-text></p>
+        <div class="nb-help-actions"><button type="button" class="btn btn-primary" data-retry>Thử lại</button></div>
+      </div>
+    </div>
+  </section>
+
+  {# ---------- Step 2: the map ---------- #}
+  <section class="nb-app" data-app hidden aria-label="Bản đồ quán ăn quanh bạn">
+    <div id="nearbyMap" class="nb-map" role="application" aria-label="Bản đồ. Bấm vào bản đồ để chọn vị trí khác."></div>
+
+    <div class="nb-topbar">
+      <div class="nb-where" data-where><span class="nb-where-dot"></span><span data-where-text>Đang xác định vị trí…</span></div>
+      <button type="button" class="nb-fab" data-locate title="Về vị trí của tôi" aria-label="Về vị trí của tôi"><i data-lucide="locate-fixed"></i></button>
+    </div>
+    <div class="nb-pick-hint" data-pick-hint hidden><i data-lucide="hand"></i> Bấm vào bản đồ để chọn vị trí</div>
+
+    <aside class="nb-panel" data-panel aria-label="Danh sách quán">
+      <button type="button" class="nb-handle" data-handle aria-label="Mở rộng / thu gọn danh sách" aria-expanded="false"><span></span></button>
+      <header class="nb-panel-head">
+        <div><h2>Quanh bạn</h2><p class="nb-status" data-status role="status" aria-live="polite">Đang chuẩn bị bản đồ…</p></div>
+        <span class="nb-count" data-count></span>
+      </header>
+      <div class="nb-controls">
+        <div class="nb-segment" role="radiogroup" aria-label="Bán kính tìm kiếm" data-radius>
+          <button type="button" role="radio" data-r="500">500 m</button><button type="button" role="radio" data-r="1000">1 km</button>
+          <button type="button" role="radio" data-r="2000" class="active" aria-checked="true">2 km</button><button type="button" role="radio" data-r="5000">5 km</button>
+        </div>
+        <div class="nb-chips" role="group" aria-label="Loại quán">
+          <button type="button" class="active" data-kind="">Tất cả</button>
+          {% for key, label in kinds.items %}<button type="button" data-kind="{{ key }}"><span data-emoji="{{ key }}"></span>{{ label }}</button>{% endfor %}
+        </div>
+      </div>
+      <nav class="nb-tabs" role="tablist">
+        <button type="button" role="tab" class="active" aria-selected="true" data-tab="places">Quán thật <b data-tab-count="places"></b></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="dishes">Món gợi ý <b data-tab-count="dishes"></b></button>
+        <button type="button" role="tab" aria-selected="false" data-tab="order">Đặt ngay <b data-tab-count="order"></b></button>
+      </nav>
+      <div class="nb-scroll" data-scroll>
+        <ol class="nb-list" data-list="places"></ol>
+        <div class="nb-list nb-dish-list" data-list="dishes" hidden></div>
+        <div class="nb-list nb-order-list" data-list="order" hidden></div>
+      </div>
+      <p class="nb-source">Quán thực tế, chưa hợp tác với DavidFood · dữ liệu © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors (ODbL)</p>
+    </aside>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{% static 'vendor/leaflet.js' %}"></script><script src="{% static 'vendor/leaflet.markercluster.js' %}"></script><script src="{% static 'js/nearby-map.js' %}"></script>{% endblock %}

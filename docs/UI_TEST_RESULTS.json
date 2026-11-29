@@ -1,0 +1,296 @@
+[
+  {
+    "page": "home",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 360,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 375,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 390,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 768,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 1024,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 1366,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "home",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "dishes",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "restaurants",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "chefs",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "recommendations",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "promotions",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  },
+  {
+    "page": "login",
+    "width": 1920,
+    "overflow": false,
+    "broken_images": []
+  }
+]

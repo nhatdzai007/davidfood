@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The website's chef-hat logo (drawn on a 64-unit grid) centred inside the 108dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="20.4" android:translateY="23.4" android:scaleX="1.05" android:scaleY="1.05">
+        <path android:pathData="M20,31c-12,-1 -9,-19 3,-17 3,-11 17,-11 20,0 12,-2 15,16 2,17v16H20Z"
+            android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineJoin="round" android:fillColor="#00000000" />
+        <path android:pathData="M20,40h25"
+            android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineJoin="round" android:fillColor="#00000000" />
+    </group>
+</vector>
