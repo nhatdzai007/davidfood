@@ -1,5 +1,7 @@
 # DavidFood — Ăn ngon mỗi ngày, đầu bếp đến tận nhà
 
+Mã nguồn: https://github.com/nhatdzai007/davidfood · Web chạy thật: https://davidfood.food
+
 Website đồ án **đặt món ăn, thuê đầu bếp theo yêu cầu và gợi ý thực đơn thông minh**, viết bằng Python/Django, Django Templates và MySQL 8/utf8mb4. Chạy trực tiếp trên Windows, không dùng Docker hay SQLite. Các luồng chính hoạt động với dữ liệu MySQL, không có dashboard KPI cố định.
 
 ## Mở website trong workspace hiện tại
