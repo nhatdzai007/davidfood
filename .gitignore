@@ -21,3 +21,10 @@ test-results/
 .ruff_cache/
 *.tar.gz
 docs/screenshots/roles/
+
+# Defence Q&A notes (personal)
+docs/HOI_DAP_BAO_VE.*
+
+# Interactive defence slides (personal, built from .runtime/deck_src)
+/DavidFood - *.html
+*.pptx

@@ -228,8 +228,10 @@ class BookingWorkflowTests(BusinessCase):
             chefs.confirm_booking(self.customer, b.pk, qb.pk)
 
     def test_adjacent_bookings_allowed(self):
+        # [SỬA] Hai lịch liền nhau giờ phải cách 30 phút (kết ca + 30 phút), nên lịch B bắt đầu
+        # 12:30 thay vì 12:00. Trường hợp liền sát 12:00 bị chặn: xem ChefTravelGapTests (test_qa_fixes.py).
         a, qa = self.quoted_booking()
-        b, qb = self.quoted_booking(starts_at=self.start + timedelta(hours=2))
+        b, qb = self.quoted_booking(starts_at=self.start + timedelta(hours=2, minutes=30))
         chefs.confirm_booking(self.customer, a.pk, qa.pk)
         confirmed = chefs.confirm_booking(self.customer, b.pk, qb.pk)
         self.assertEqual(confirmed.status, 'confirmed')

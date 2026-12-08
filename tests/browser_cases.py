@@ -357,7 +357,8 @@ class BrowserTests(StaticLiveServerTestCase):
                 page.locator(f'[name={name}]').fill(value)
             page.get_by_role('button', name='Tạo tài khoản').click()
             page.wait_for_url(self.live_server_url + reverse('account'))
-            expect(page.locator('.messages')).to_contain_text('Tài khoản khach.nhanh@gmail.com đã được tạo')
+            expect(page.locator('.swal2-popup')).to_contain_text('Đăng ký thành công!')
+            expect(page.locator('.messages')).to_contain_text('tài khoản khach.nhanh@gmail.com đã được tạo')
 
     def concurrent_posts(self, specifications):
         from concurrent.futures import ThreadPoolExecutor

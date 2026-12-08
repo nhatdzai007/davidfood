@@ -91,15 +91,15 @@ class RegistrationForm(StyledFormMixin, UserCreationForm):
             from .email_check import normalize, check_format
             email = normalize(self.cleaned_data['email'])
             check_format(email)
-            if User.objects.filter(email__iexact=email).exists():
+            # A sign-up left unconfirmed under the old code flow does not hold the address: save() replaces it.
+            if User.objects.filter(email__iexact=email, email_verified=True).exists():
                 raise forms.ValidationError('Email đã được sử dụng.')
             return email
         return unique_checked_email(self.cleaned_data['email'], request=self.request, allow_unverified=True)
 
     def clean_phone(self):
         phone = self.cleaned_data['phone']
-        users = User.objects.filter(phone=phone)
-        if (users.filter(email_verified=True) if settings.EMAIL_VERIFICATION else users).exists():
+        if User.objects.filter(phone=phone, email_verified=True).exists():
             raise forms.ValidationError('Số điện thoại đã được sử dụng.')
         return phone
 

@@ -181,3 +181,16 @@ class RegistrationNoVerifyTests(BusinessCase):
         self.assertRedirects(response, reverse('account'), fetch_redirect_response=False)
         svc.add_to_cart(self.customer, self.dish.pk)
         self.assertTrue(svc.checkout(self.customer, self.address.pk, 'cod').pk)
+
+
+@_override(EMAIL_VERIFICATION=False)
+class RegistrationReplacesUnverifiedTests(BusinessCase):
+    def test_email_left_unverified_by_the_old_flow_can_register_again(self):
+        old = User.objects.create_user(username='cu@gmail.com', email='cu@gmail.com', password='x', full_name='Cũ',
+                                       phone='0911111111', role='customer', email_verified=False)
+        response = self.client.post(reverse('register'), {'full_name': 'Mới', 'email': 'cu@gmail.com', 'phone': '0911111111',
+            'role': 'customer', 'password1': 'MatKhauRatManh@2026', 'password2': 'MatKhauRatManh@2026'}, follow=True)
+        self.assertContains(response, 'data-registered="Đăng ký thành công!')
+        new = User.objects.get(email='cu@gmail.com')
+        self.assertNotEqual(new.pk, old.pk)
+        self.assertTrue(new.email_verified)

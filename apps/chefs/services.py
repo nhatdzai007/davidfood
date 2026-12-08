@@ -13,6 +13,12 @@ from .models import Chef, ServicePackage, Booking, Quote, BookingHistory
 BUSY_STATES = ['confirmed', 'in_progress', 'awaiting_completion']
 BUSY_MESSAGE = 'Đầu bếp đã bận trong khung giờ này, vui lòng chọn ngày giờ khác.'
 
+# [SỬA] Sau khi kết ca, đầu bếp được tự động cộng thêm 30 phút nghỉ/di chuyển.
+# Ví dụ lịch 14:30–16:30 thì đầu bếp bận tới 17:00: khách sau chỉ đặt được từ 17:00,
+# không được đặt bắt đầu trong khoảng 16:30–16:59.
+# Muốn đổi số phút thì chỉ cần sửa ở dòng này.
+TRAVEL_GAP = timedelta(minutes=30)
+
 
 def busy_slots(chef, day, exclude=None):
     """Booked (confirmed or ongoing) intervals of a chef on one local date, for showing before the customer submits."""
@@ -20,7 +26,9 @@ def busy_slots(chef, day, exclude=None):
     items = Booking.objects.filter(chef=chef, status__in=BUSY_STATES, starts_at__lt=midnight + timedelta(days=1), ends_at__gt=midnight)
     if exclude:
         items = items.exclude(pk=exclude)
-    return [(timezone.localtime(b.starts_at), timezone.localtime(b.ends_at)) for b in items.order_by('starts_at')]
+    # [SỬA] Giờ "bận" hiển thị cho khách đã cộng thêm 30 phút sau khi kết ca.
+    # Ví dụ: lịch 14:30–16:30 sẽ hiện là bận 14:30–17:00.
+    return [(timezone.localtime(b.starts_at), timezone.localtime(b.ends_at + TRAVEL_GAP)) for b in items.order_by('starts_at')]
 
 
 def validate_schedule(chef, starts, ends, district, exclude=None, check_lead=True):
@@ -35,7 +43,12 @@ def validate_schedule(chef, starts, ends, district, exclude=None, check_lead=Tru
         raise ValidationError('Đầu bếp nghỉ ngày này hoặc thời gian kéo dài qua ngày khác.')
     if not chef.availability.filter(weekday=local_start.weekday(), starts__lte=local_start.time(), ends__gte=local_end.time()).exists():
         raise ValidationError('Thời gian nằm ngoài lịch làm việc của đầu bếp.')
-    overlaps = Booking.objects.filter(chef=chef, status__in=BUSY_STATES, starts_at__lt=ends, ends_at__gt=starts)
+    # [SỬA] Chỉ cộng thêm 30 phút SAU giờ kết ca của lịch đã có:
+    #   lịch cũ 14:30–16:30 thì đầu bếp bận tới 17:00 -> lịch mới phải bắt đầu từ 17:00 trở đi.
+    # Trước đây: ends_at__gt=starts (kết ca 16:30 là nhận lịch 16:30 ngay).
+    overlaps = Booking.objects.filter(chef=chef, status__in=BUSY_STATES,
+                                      starts_at__lt=ends,
+                                      ends_at__gt=starts - TRAVEL_GAP)
     if exclude:
         overlaps = overlaps.exclude(pk=exclude)
     if overlaps.exists():

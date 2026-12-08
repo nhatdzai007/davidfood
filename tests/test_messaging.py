@@ -89,7 +89,8 @@ class ChefAutoReplyTests(MessagingCase):
         confirm_booking(self.customer, booking.pk, quote.pk)
         day = timezone.localtime(self.start)
         answer = self.bot_says(f'{day:%d/%m} đầu bếp có nhận lịch không', self.chef_thread)
-        self.assertIn('đã kín các khung 10:00–12:00', answer)
+        # [SỬA] Chatbot báo giờ bận đã cộng 30 phút sau khi kết ca (lịch 10:00–12:00 -> kín tới 12:30).
+        self.assertIn('đã kín các khung 10:00–12:30', answer)
 
 
 class HandOverTests(MessagingCase):

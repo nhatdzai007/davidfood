@@ -133,7 +133,8 @@ class ChefBusyTests(BusinessCase):
         self.assertFalse(data['ok'])
         self.assertTrue(data['busy_conflict'])
         self.assertEqual(data['message'], BUSY_MESSAGE)
-        self.assertEqual(data['busy'], [{'from': '10:00', 'to': '12:00'}])
+        # [SỬA] Lịch 10:00–12:00 giờ hiển thị bận đến 12:30 (cộng 30 phút sau khi kết ca).
+        self.assertEqual(data['busy'], [{'from': '10:00', 'to': '12:30'}])
 
     def test_check_free_slot(self):
         data = self.check(timezone.localtime(self.start) + timedelta(hours=3))
@@ -158,6 +159,64 @@ class ChefBusyTests(BusinessCase):
     def test_service_raises_busy_code(self):
         with self.assertRaises(ValidationError) as ctx:
             self.new_booking()
+        self.assertEqual(ctx.exception.code, 'busy')
+
+
+
+# [THÊM] Test cho luật cộng 30 phút sau khi kết ca.
+# Lịch đã xác nhận: 10:00–12:00 (gói 2 giờ), nên đầu bếp bận tới 12:30:
+# khách sau chỉ đặt được từ 12:30, không được bắt đầu trong 12:00–12:29.
+class ChefTravelGapTests(BusinessCase):
+    def confirm_first(self):
+        booking, quote = self.quoted_booking()
+        confirm_booking(self.customer, booking.pk, quote.pk)   # đầu bếp bận 10:00–12:00
+
+    def at(self, hours, minutes=0):
+        return self.start + timedelta(hours=hours, minutes=minutes)   # self.start là 10:00
+
+    # --- Lịch mới nằm SAU lịch cũ ---
+
+    def test_booking_right_at_end_of_shift_is_rejected(self):
+        self.confirm_first()
+        with self.assertRaises(ValidationError) as ctx:
+            self.new_booking(starts_at=self.at(2))                     # 12:00, vừa kết ca
+        self.assertEqual(ctx.exception.code, 'busy')
+
+    def test_booking_inside_the_30_minutes_is_rejected(self):
+        self.confirm_first()
+        with self.assertRaises(ValidationError) as ctx:
+            self.new_booking(starts_at=self.at(2, 29))                 # 12:29, mới kết ca 29 phút
+        self.assertEqual(ctx.exception.code, 'busy')
+
+    def test_booking_exactly_30_minutes_after_is_allowed(self):
+        self.confirm_first()
+        self.new_booking(starts_at=self.at(2, 30))                     # 12:30, vừa đủ 30 phút
+
+    # --- Lịch mới nằm TRƯỚC lịch cũ: không cộng gì ---
+
+    def test_booking_ending_right_before_is_allowed(self):
+        self.confirm_first()
+        self.new_booking(starts_at=self.at(-2))                        # 8:00–10:00, chỉ tính 30 phút SAU kết ca
+
+    # --- Ô kiểm tra giờ trống trên form đặt lịch ---
+
+    def test_live_check_uses_travel_gap(self):
+        self.confirm_first()
+        url = reverse('check_chef_slot', args=[self.chef.slug])
+        def check(starts):
+            return self.client.get(url, {'package': self.package.pk,
+                                         'starts_at': timezone.localtime(starts).strftime('%Y-%m-%dT%H:%M')}).json()
+        self.assertFalse(check(self.at(2, 15))['ok'])
+        self.assertTrue(check(self.at(2, 30))['ok'])
+
+    # --- Chốt lịch cũng phải tuân theo luật 30 phút ---
+
+    def test_cannot_confirm_two_bookings_without_the_30_minutes(self):
+        first, first_quote = self.quoted_booking()
+        second, second_quote = self.quoted_booking(starts_at=self.at(2, 15))   # cả hai mới là yêu cầu, chưa chặn nhau
+        confirm_booking(self.customer, first.pk, first_quote.pk)
+        with self.assertRaises(ValidationError) as ctx:
+            confirm_booking(self.customer, second.pk, second_quote.pk)
         self.assertEqual(ctx.exception.code, 'busy')
 
 

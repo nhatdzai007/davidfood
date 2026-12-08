@@ -41,7 +41,8 @@ def register(request):
         user = form.save()
         if not settings.EMAIL_VERIFICATION:
             login(request, user, backend='apps.accounts.backends.EmailBackend')
-            messages.success(request, f'Chào mừng {user.full_name}! Tài khoản {user.email} đã được tạo.')
+            messages.success(request, f'Đăng ký thành công! Chào mừng {user.full_name}, tài khoản {user.email} đã được tạo.',
+                             extra_tags='registered')
             return redirect('account')
         # No login yet: the account only opens once the code or link proves the mailbox is real and theirs.
         request.session[SESSION_KEY] = user.pk

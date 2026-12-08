@@ -157,6 +157,12 @@
     }, 12000);
   }
   document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+  // Just signed up: a clear success popup on top of the green message.
+  const registered = document.querySelector('[data-registered]');
+  if (registered && window.Swal) {
+    Swal.fire({icon: 'success', title: 'Đăng ký thành công!', text: registered.dataset.registered.replace(/^Đăng ký thành công!\s*/, ''),
+      confirmButtonText: 'Bắt đầu đặt món', confirmButtonColor: '#ff6b35'});
+  }
   if (document.body.dataset.authenticated === 'yes') {
     // Poll for notifications; pop a toast for every new one (new order for a restaurant, new booking for a chef...).
     const baseTitle = document.title;
